@@ -22,6 +22,12 @@ const leer = async (rel) => JSON.parse(await readFile(resolve(RAIZ, rel), 'utf8'
 
 const clave = (t) => t.normalize('NFD').replace(/[^a-z0-9]/gi, '').toLowerCase();
 
+// Nombres con tildes para los programas que agrega el scraper (el título que
+// deduce del slug no las lleva).
+const NOMBRES = {
+  'administracion-de-empresas': 'Administración de Empresas',
+};
+
 export function fusionar(base, scraped, oficial) {
   const porId = (arr) => new Map(arr.map((p) => [p.id, p]));
   const scr = porId(scraped);
@@ -36,7 +42,9 @@ export function fusionar(base, scraped, oficial) {
   });
   // Programas que el scraper trajo y la base aún no tenía.
   const idsBase = new Set(base.map((p) => p.id));
-  const nuevos = scraped.filter((s) => !idsBase.has(s.id) && s.semestres?.length);
+  const nuevos = scraped
+    .filter((s) => !idsBase.has(s.id) && s.semestres?.length)
+    .map((s) => (NOMBRES[s.id] ? { ...s, nombre: NOMBRES[s.id] } : s));
   return [...fusionado, ...nuevos].sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
 }
 
