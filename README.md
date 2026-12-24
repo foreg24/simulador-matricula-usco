@@ -69,14 +69,20 @@ Necesitas Node.js 20 o superior.
 npm run dev
 ```
 
-Abre http://localhost:3000. Las pruebas se corren con `npm test`.
+Levanta el servidor local (http://localhost:4610): inicias sesión con tu
+cuenta de la USCO y entras al simulador con tus datos reales. Corre solo en tu
+computador; la contraseña no se guarda. Ver [Scraper autenticado](#scraper-autenticado-de-tus-propios-datos).
+
+Para la versión de solo datos de prueba (sin iniciar sesión), usa
+`npm run preview` y abre http://localhost:3000. Las pruebas: `npm test`.
 
 ## Estructura
 
 - `js/horario.js`: genera los grupos y detecta cruces.
 - `js/app.js`: pantallas e interacción.
 - `data/pensum.json`: asignaturas por programa y semestre (generado con `npm run pensum`).
-- `tools/`: scraper del pensum y ensamblado de `pensum.json`.
+- `tools/scrape-pensum.mjs`, `tools/build-pensum.mjs`: scraper y ensamblado del pensum.
+- `tools/usco-datos.mjs`, `tools/servidor-local.mjs`, `tools/mis-datos.mjs`: scraper autenticado y servidor local.
 - `test/`: pruebas de la lógica de horarios y del scraper.
 
 ## Publicar en Vercel

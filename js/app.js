@@ -14,6 +14,10 @@ let vista = 'cursos';
 let cursoActivo = null;
 let grupoActivo = null;
 
+// Prellenado opcional desde la URL (lo usa la página local tras iniciar sesión).
+const PREFILL = Object.fromEntries(new URLSearchParams(location.search));
+let misDatos = null; // lista completa de datos scrapeados, para el popup
+
 /* ---------- Utilidades ---------- */
 
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -123,6 +127,16 @@ function pintarIngreso() {
   };
   llenarSemestres();
   form.programa.addEventListener('change', llenarSemestres);
+  // Si la página local pasó datos reales, se prellenan (el usuario puede cambiarlos).
+  if (PREFILL.nombre || PREFILL.programa) {
+    if (PREFILL.codigo) form.codigo.value = PREFILL.codigo;
+    if (PREFILL.nombre) form.nombre.value = PREFILL.nombre;
+    if (PREFILL.programa && pensum.some((p) => p.id === PREFILL.programa)) {
+      form.programa.value = PREFILL.programa;
+      llenarSemestres();
+    }
+    if (PREFILL.semestre) form.semestre.value = PREFILL.semestre;
+  }
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const d = Object.fromEntries(new FormData(form));
@@ -172,12 +186,14 @@ function pintarToken() {
 /* ---------- Pasos previos y cierre ---------- */
 
 const AVATAR = '<svg viewBox="0 0 92 112" class="avatar" aria-hidden="true"><path d="M0 0h92v112H0z" fill="#cfd8dc"/><path d="M8 112c0-26 16-36 38-36s38 10 38 36z" fill="#4d626c"/><path d="M37 62h18v18q-9 9-18 0z" fill="#d9a987"/><ellipse cx="46" cy="46" rx="18" ry="22" fill="#e8bd9d"/><path d="M27 45c-3-24 8-30 20-30s22 7 18 30c-3-10-8-14-19-14s-16 4-19 14z" fill="#3a2f2b"/></svg>';
+// Foto real cuando la pasa la página local; si no, el avatar genérico.
+const FOTO_HTML = PREFILL.foto ? `<img class="avatar" src="${encodeURI(PREFILL.foto)}" alt="Foto del estudiante">` : AVATAR;
 
 function marcoPaso(titulo, subtitulo, contenido) {
   document.title = `${titulo} · Simulador USCO`;
   app.innerHTML = `
     <div class="paso">
-      <header class="paso-barra"><span class="foto-mini">${AVATAR}</span>${esc(estado.estudiante.nombre)}</header>
+      <header class="paso-barra"><span class="foto-mini">${FOTO_HTML}</span>${esc(estado.estudiante.nombre)}</header>
       <main><section class="tarjeta panel">
         <header><h1>${titulo}</h1><p>${subtitulo}</p></header>
         <div class="paso-cuerpo">${contenido}</div>
@@ -347,14 +363,15 @@ function pintar() {
           </div>
         </header>
         <section class="tarjeta ficha">
-          <div class="foto">${AVATAR}</div>
+          <div class="foto">${FOTO_HTML}</div>
           <div>
             <h1>${esc(e.nombre)}</h1>
             <dl>
-              ${dato('Código', esc(e.codigo))}${dato('Programa', esc(programa().nombre))}${dato('Sede', 'Neiva')}
-              ${dato('Periodo', 'Simulación')}${dato('Créditos Aprobados', `${creditosAprobados} de ${creditosPrograma}`)}
-              ${dato('Créditos Matriculados', `<strong>${creditos()} de ${MAX_CREDITOS}</strong>`)}
+              ${dato('Código', esc(e.codigo))}${dato('Programa', esc(programa().nombre))}${dato('Sede', esc(PREFILL.sede || 'Neiva'))}
+              ${dato('Periodo', esc(PREFILL.periodo || 'Simulación'))}${dato('Créditos Aprobados', PREFILL.aprob ? esc(PREFILL.aprob) : `${creditosAprobados} de ${creditosPrograma}`)}
+              ${PREFILL.puntaje ? dato('Puntaje', esc(PREFILL.puntaje)) : ''}${dato('Créditos Matriculados', `<strong>${creditos()} de ${MAX_CREDITOS}</strong>`)}
             </dl>
+            ${misDatos && misDatos.length ? '<button class="btn btn-datos" data-accion="verDatos">Ver todos mis datos</button>' : ''}
           </div>
         </section>
         <div class="barra">
@@ -632,6 +649,17 @@ const acciones = {
   imprimir: () => print(),
   aceptarDatos: () => irAPaso('requisitos'),
   entrarMatricula: () => irAPaso('matricula'),
+  verDatos() {
+    if (!misDatos || !misDatos.length) return;
+    const filas = misDatos.map(([k, v]) => `<li><b>${esc(k)}</b><span>${esc(v)}</span></li>`).join('');
+    preguntar({
+      icono: '✓',
+      titulo: 'Mis datos (USCO a la mano)',
+      cuerpo: `<ul class="datos-scrape">${filas}</ul>
+        <p class="nota-datos">Traídos con tu sesión desde la API oficial. Scraping autenticado.</p>`,
+      botones: [['ok', 'Cerrar']],
+    });
+  },
   verCertificado: () => irAPaso('certificado'),
   volverGuardada: () => irAPaso('guardada'),
   salirDirecto: salir,
@@ -686,7 +714,27 @@ try {
   const r = await fetch('data/pensum.json');
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   pensum = await r.json();
-  if (estado.estudiante && programa()) abrirSesion();
+  // La página local pasó un login autenticado: se entra al simulador identificado.
+  const progAuth = pensum.find((p) => p.id === PREFILL.programa);
+  if (PREFILL.auth && progAuth) {
+    misDatos = await fetch('mis-datos.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    estado = {
+      tema: estado.tema,
+      // Tras el login real se pasa por la verificación estilizada, datos y requisitos.
+      paso: 'token',
+      estudiante: {
+        codigo: (PREFILL.codigo || '').replace(/^u/i, ''),
+        nombre: PREFILL.nombre || 'Estudiante',
+        programa: PREFILL.programa,
+        semestre: Math.min(Math.max(Number(PREFILL.semestre) || 2, 1), progAuth.semestres.length),
+        ingles: false,
+      },
+      requisitos: {}, seleccion: {}, inicio: null,
+    };
+    guardarEstado();
+    history.replaceState(null, '', location.pathname); // quita los datos de la URL
+    abrirSesion();
+  } else if (estado.estudiante && programa()) abrirSesion();
   else pintarIngreso();
 } catch (error) {
   console.error(error);

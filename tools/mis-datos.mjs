@@ -47,6 +47,12 @@ async function principal() {
   linea('Correo', d.correo);
   console.log('════════════════════════════════════════════\n');
   console.log('Endpoints que respondieron:', d.fuentes.length ? d.fuentes.join(', ') : 'ninguno (solo el token)');
+  // El volcado crudo (incluye datos personales) solo con --debug, para no
+  // mostrar la cédula en pantalla sin querer.
+  if (process.argv.includes('--debug')) {
+    console.log('\nRespuestas de la API (--debug):');
+    console.log(JSON.stringify(d.ficha, null, 2));
+  }
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url))
