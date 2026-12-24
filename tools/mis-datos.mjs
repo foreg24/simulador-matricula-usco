@@ -79,12 +79,33 @@ async function login(usuario, contrasena) {
   return cuerpo.access_token;
 }
 
+// La identificación y el detalle del programa están en varios endpoints; se
+// prueban en orden y se junta lo que respondan. Todos consultan TU propio código.
+const ENDPOINTS = (codigo) => [
+  `${BASE}/persona/obtener-persona-codigo/${codigo}`,
+  `${BASE}/estudiante/estudiante-get/${codigo}`,
+  `${BASE}/estudiante/carnet-estamento/${codigo}`,
+  `${BASE}/estudiante/carnets/${codigo}`,
+];
+
+function vacio(x) {
+  return x == null || (Array.isArray(x) && x.length === 0) ||
+    (typeof x === 'object' && Object.keys(x).length === 0);
+}
+
 async function miRegistro(token, codigo) {
-  const r = await fetch(`${BASE}/estudiante/estudiante-get/${codigo}`, {
-    headers: { Authorization: 'Bearer ' + token, 'Content-type': 'application/json' },
-  });
-  if (!r.ok) return null; // seguimos con lo que trae el token
-  return r.json().catch(() => null);
+  const registros = {};
+  for (const url of ENDPOINTS(codigo)) {
+    try {
+      const r = await fetch(url, {
+        headers: { Authorization: 'Bearer ' + token, 'Content-type': 'application/json' },
+      });
+      if (!r.ok) continue;
+      const cuerpo = await r.json().catch(() => null);
+      if (!vacio(cuerpo)) registros[url.replace(`${BASE}/`, '')] = cuerpo;
+    } catch { /* se intenta el siguiente */ }
+  }
+  return registros;
 }
 
 async function principal() {
@@ -97,9 +118,10 @@ async function principal() {
   const t = decodificarToken(token);
   const codigo = t.personaCodigo;
 
-  const registro = await miRegistro(token, codigo);
-  const ident = { ...buscar(t, /identific|document/i), ...buscar(registro ?? {}, /identific|document/i) };
-  const programa = { ...buscar(t, /programa|uaa/i), ...buscar(registro ?? {}, /programa|uaa/i) };
+  const registros = await miRegistro(token, codigo);
+  const todo = { token: t, ...registros };
+  const ident = buscar(todo, /identific|document|cedula|\bcc\b/i);
+  const programa = buscar(todo, /programa|uaa/i);
 
   const linea = (etq, val) => console.log(`  ${etq.padEnd(16)} ${val ?? '(no disponible)'}`);
   console.log('\n════════ TUS DATOS (USCO a la mano) ════════');
@@ -112,12 +134,13 @@ async function principal() {
 
   console.log('Campos de identificación encontrados:', ident);
   console.log('Campos de programa encontrados:', programa);
-  if (registro) {
-    console.log('\nRegistro completo del estudiante (tu propia ficha):');
-    console.log(JSON.stringify(registro, null, 2));
+  const fuentes = Object.keys(registros);
+  console.log('Endpoints que respondieron:', fuentes.length ? fuentes.join(', ') : 'ninguno (solo el token)');
+  if (fuentes.length) {
+    console.log('\nTu ficha (lo que devolvió la API):');
+    console.log(JSON.stringify(registros, null, 2));
   } else {
-    console.log('\n(El endpoint del estudiante no respondió; los datos de arriba salen del token.)');
-    console.log('Contenido del token:', JSON.stringify(t, null, 2));
+    console.log('\nContenido de tu token:', JSON.stringify(t, null, 2));
   }
 }
 
