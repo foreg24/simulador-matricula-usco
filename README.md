@@ -41,6 +41,22 @@ Eso hace dos pasos:
 
 El scraper solo toma **información pública y no personal** (nombres de asignaturas). El parser y la fusión tienen pruebas en `test/scraper.test.js`.
 
+### Scraper autenticado de tus propios datos
+
+`tools/mis-datos.mjs` es una demostración de **scraping autenticado**: inicia sesión con *tu* usuario y contraseña de la USCO (el login OAuth real de USCO a la mano), maneja el token Bearer y consulta la API del estudiante para mostrar **tu** nombre, identificación y programa.
+
+```
+npm run mis-datos
+```
+
+Reglas de privacidad, por diseño:
+
+- Corre **solo en tu computador**; no es una página web.
+- La contraseña se pide al momento y **no se guarda, no se imprime ni se sube** a ningún lado: viaja únicamente al `/oauth/token` de la USCO, igual que la app oficial.
+- Consulta **solo tu propio código** (el que viene dentro de tu token), nunca el de otra persona.
+
+Deliberadamente **no** se expone esto en el simulador público ni se consulta el dato de terceros por código: eso revelaría nombre e identificación de personas que no lo autorizaron, protegidos por la Ley 1581 de 2012 (habeas data).
+
 ### Por qué no se consulta el nombre del estudiante por código
 
 Se evaluó resolver el nombre a partir del código estudiantil. **No se incluyó a propósito.** Sería una página pública donde cualquiera, con un código ajeno, obtendría el nombre de esa persona —y los códigos circulan en listas, carnés y correos—, así que expondría datos personales de terceros que no consintieron publicarlos. El simulador usa datos de prueba y solo raspa información pública institucional.
