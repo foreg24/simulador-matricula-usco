@@ -8,6 +8,7 @@
     "test": "node --test",
     "scrape": "node tools/scrape-pensum.mjs",
     "pensum": "node tools/scrape-pensum.mjs && node tools/build-pensum.mjs",
-    "mis-datos": "node tools/mis-datos.mjs"
+    "mis-datos": "node tools/mis-datos.mjs",
+    "local": "node tools/servidor-local.mjs"
   }
 }

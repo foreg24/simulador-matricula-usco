@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { decodificarToken, buscar } from '../tools/mis-datos.mjs';
+import { decodificarToken, buscar, normalizar } from '../tools/usco-datos.mjs';
 
 const b64url = (o) => Buffer.from(JSON.stringify(o)).toString('base64')
   .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -23,4 +23,20 @@ test('buscar encuentra claves por patrón, en objetos anidados', () => {
     personaIdentificacion: '123', numeroDocumento: '456',
   });
   assert.deepEqual(buscar(registro, /programa/i), { nombrePrograma: 'Ingeniería de Software' });
+});
+
+test('normalizar arma nombre, identificación (tipo + número) y programa', () => {
+  const token = { personaNombre: 'Jesus David', personaApellido: 'Forero Sanchez',
+    personaCodigo: 190762, personaEmail: 'u20261244375@usco.edu.co' };
+  const registros = {
+    'persona/obtener-persona-codigo/190762': [{
+      codigo: 190762, tipoDocumento: 5, documento: 'CC', identificacion: '1075796251',
+      uaaNombre: 'NEIVA - INGENIERÍA DE SOFTWARE',
+    }],
+  };
+  const d = normalizar(token, registros);
+  assert.equal(d.nombre, 'Jesus David Forero Sanchez');
+  assert.equal(d.identificacion, 'CC 1075796251'); // no toma tipoDocumento (5)
+  assert.equal(d.codigoMatricula, '20261244375');   // del correo, no el id interno
+  assert.equal(d.programa, 'NEIVA - INGENIERÍA DE SOFTWARE');
 });
