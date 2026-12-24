@@ -1,0 +1,759 @@
+[
+  {
+    "id": "ingenieria-de-software",
+    "nombre": "Ingeniería de Software",
+    "semestres": [
+      [
+        {
+          "nombre": "Fundamentos de matemáticas",
+          "creditos": 3
+        },
+        {
+          "nombre": "Introducción a la ingeniería de software",
+          "creditos": 2
+        },
+        {
+          "nombre": "Arquitectura de hardware",
+          "creditos": 3
+        },
+        {
+          "nombre": "Comunicación lingüística",
+          "creditos": 2
+        },
+        {
+          "nombre": "Algorítmica para programación I",
+          "creditos": 3
+        },
+        {
+          "nombre": "Dibujo de ingeniería",
+          "creditos": 2
+        },
+        {
+          "nombre": "Medio ambiente",
+          "creditos": 1
+        },
+        {
+          "nombre": "Inglés I",
+          "creditos": 0
+        }
+      ],
+      [
+        {
+          "nombre": "Cálculo diferencial",
+          "creditos": 4,
+          "requiere": [
+            "Fundamentos de matemáticas"
+          ]
+        },
+        {
+          "nombre": "Álgebra lineal",
+          "creditos": 3
+        },
+        {
+          "nombre": "Sistemas operativos",
+          "creditos": 3,
+          "requiere": [
+            "Arquitectura de hardware"
+          ]
+        },
+        {
+          "nombre": "Algorítmica para programación II",
+          "creditos": 3,
+          "requiere": [
+            "Algorítmica para programación I"
+          ]
+        },
+        {
+          "nombre": "Física mecánica",
+          "creditos": 4
+        },
+        {
+          "nombre": "Constitución política",
+          "creditos": 1
+        },
+        {
+          "nombre": "Inglés II",
+          "creditos": 0,
+          "requiere": [
+            "Inglés I"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Cálculo integral",
+          "creditos": 4,
+          "requiere": [
+            "Cálculo diferencial"
+          ]
+        },
+        {
+          "nombre": "Electiva I (Ciencias básicas)",
+          "creditos": 3
+        },
+        {
+          "nombre": "Redes",
+          "creditos": 3,
+          "requiere": [
+            "Sistemas operativos"
+          ]
+        },
+        {
+          "nombre": "Bases de datos",
+          "creditos": 3,
+          "requiere": [
+            "Sistemas operativos"
+          ]
+        },
+        {
+          "nombre": "Programación orientada a objetos",
+          "creditos": 3,
+          "requiere": [
+            "Algorítmica para programación II"
+          ]
+        },
+        {
+          "nombre": "Física electromagnética",
+          "creditos": 4,
+          "requiere": [
+            "Física mecánica"
+          ]
+        },
+        {
+          "nombre": "Inglés III",
+          "creditos": 0,
+          "requiere": [
+            "Inglés II"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Cálculo vectorial",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo integral"
+          ]
+        },
+        {
+          "nombre": "Computación física",
+          "creditos": 4,
+          "requiere": [
+            "Electiva I (Ciencias básicas)",
+            "Redes"
+          ]
+        },
+        {
+          "nombre": "Programación web",
+          "creditos": 3,
+          "requiere": [
+            "Bases de datos",
+            "Programación orientada a objetos"
+          ]
+        },
+        {
+          "nombre": "Biología general",
+          "creditos": 3
+        },
+        {
+          "nombre": "Ética",
+          "creditos": 1
+        },
+        {
+          "nombre": "Electiva I (Ciencias básicas de ingeniería)",
+          "creditos": 3
+        },
+        {
+          "nombre": "Inglés IV",
+          "creditos": 0,
+          "requiere": [
+            "Inglés III"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Ecuaciones diferenciales",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo vectorial"
+          ]
+        },
+        {
+          "nombre": "Probabilidad y estadística",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo vectorial"
+          ]
+        },
+        {
+          "nombre": "Programación de dispositivos móviles",
+          "creditos": 3,
+          "requiere": [
+            "Programación web"
+          ]
+        },
+        {
+          "nombre": "Ingeniería de software",
+          "creditos": 3
+        },
+        {
+          "nombre": "Electiva socio-humanística I",
+          "creditos": 2
+        },
+        {
+          "nombre": "Electiva II (Ciencias básicas de ingeniería)",
+          "creditos": 3
+        },
+        {
+          "nombre": "Inglés especializado para software",
+          "creditos": 2,
+          "requiere": [
+            "Inglés IV"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Electiva socio-humanística II",
+          "creditos": 2
+        },
+        {
+          "nombre": "Proyecto integrador I",
+          "creditos": 3,
+          "requiere": [
+            "Bases de datos"
+          ]
+        },
+        {
+          "nombre": "Ingeniería de software avanzada",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de software"
+          ]
+        },
+        {
+          "nombre": "Lenguajes para la web",
+          "creditos": 3,
+          "requiere": [
+            "Programación web"
+          ]
+        },
+        {
+          "nombre": "Electiva ciencias de la computación I",
+          "creditos": 3
+        },
+        {
+          "nombre": "Ecología",
+          "creditos": 2
+        }
+      ],
+      [
+        {
+          "nombre": "Métodos numéricos",
+          "creditos": 3,
+          "requiere": [
+            "Ecuaciones diferenciales"
+          ]
+        },
+        {
+          "nombre": "Fundamentos de administración",
+          "creditos": 2
+        },
+        {
+          "nombre": "Proyecto integrador II",
+          "creditos": 3,
+          "requiere": [
+            "Proyecto integrador I"
+          ]
+        },
+        {
+          "nombre": "Ingeniería de software orientada a objetos",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de software avanzada"
+          ]
+        },
+        {
+          "nombre": "Computación en el cliente",
+          "creditos": 3,
+          "requiere": [
+            "Lenguajes para la web"
+          ]
+        },
+        {
+          "nombre": "Electiva ciencias de la computación II",
+          "creditos": 3
+        }
+      ],
+      [
+        {
+          "nombre": "Fundamentos de economía",
+          "creditos": 2
+        },
+        {
+          "nombre": "Modalidad de grado",
+          "creditos": 1
+        },
+        {
+          "nombre": "Proyecto integrador III",
+          "creditos": 3,
+          "requiere": [
+            "Proyecto integrador II"
+          ]
+        },
+        {
+          "nombre": "Compiladores",
+          "creditos": 2,
+          "requiere": [
+            "Ingeniería de software orientada a objetos"
+          ]
+        },
+        {
+          "nombre": "Ingeniería de requerimientos",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de software avanzada"
+          ]
+        },
+        {
+          "nombre": "Computación en el servidor",
+          "creditos": 3,
+          "requiere": [
+            "Computación en el cliente"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Electiva desarrollo de software I",
+          "creditos": 3
+        },
+        {
+          "nombre": "Proyecto integrador IV",
+          "creditos": 3,
+          "requiere": [
+            "Proyecto integrador III"
+          ]
+        },
+        {
+          "nombre": "Gestión de proyectos de software",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de requerimientos"
+          ]
+        },
+        {
+          "nombre": "Calidad de software",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de requerimientos"
+          ]
+        },
+        {
+          "nombre": "Electiva ingeniería de software I",
+          "creditos": 3
+        },
+        {
+          "nombre": "Deporte formativo",
+          "creditos": 0
+        }
+      ],
+      [
+        {
+          "nombre": "Legislación informática",
+          "creditos": 2
+        },
+        {
+          "nombre": "Electiva desarrollo de software II",
+          "creditos": 3
+        },
+        {
+          "nombre": "Inteligencia artificial",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de software orientada a objetos"
+          ]
+        },
+        {
+          "nombre": "Mantenimiento y pruebas de software",
+          "creditos": 2,
+          "requiere": [
+            "Calidad de software"
+          ]
+        },
+        {
+          "nombre": "Electiva ingeniería de software II",
+          "creditos": 3
+        }
+      ]
+    ],
+    "oficial": true
+  },
+  {
+    "id": "ingenieria-electronica",
+    "nombre": "Ingeniería Electrónica",
+    "semestres": [
+      [
+        {
+          "nombre": "Cálculo diferencial",
+          "creditos": 4
+        },
+        {
+          "nombre": "Física mecánica",
+          "creditos": 4
+        },
+        {
+          "nombre": "Álgebra lineal",
+          "creditos": 3
+        },
+        {
+          "nombre": "Taller de elementos",
+          "creditos": 2
+        },
+        {
+          "nombre": "Dibujo de ingeniería",
+          "creditos": 2
+        },
+        {
+          "nombre": "Introducción a la ingeniería electrónica",
+          "creditos": 2
+        },
+        {
+          "nombre": "Inglés I",
+          "creditos": 0
+        }
+      ],
+      [
+        {
+          "nombre": "Cálculo integral",
+          "creditos": 4,
+          "requiere": [
+            "Cálculo diferencial"
+          ]
+        },
+        {
+          "nombre": "Física electromagnética",
+          "creditos": 4,
+          "requiere": [
+            "Física mecánica"
+          ]
+        },
+        {
+          "nombre": "Electiva ciencias básicas",
+          "creditos": 3
+        },
+        {
+          "nombre": "Teoría de circuitos DC",
+          "creditos": 4,
+          "requiere": [
+            "Taller de elementos",
+            "Álgebra lineal"
+          ]
+        },
+        {
+          "nombre": "Constitución política",
+          "creditos": 1
+        },
+        {
+          "nombre": "Ética",
+          "creditos": 1
+        },
+        {
+          "nombre": "Inglés II",
+          "creditos": 0,
+          "requiere": [
+            "Inglés I"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Cálculo vectorial",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo integral"
+          ]
+        },
+        {
+          "nombre": "Ecuaciones diferenciales",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo integral"
+          ]
+        },
+        {
+          "nombre": "Teoría de circuitos AC",
+          "creditos": 4,
+          "requiere": [
+            "Teoría de circuitos DC",
+            "Cálculo integral"
+          ]
+        },
+        {
+          "nombre": "Electrónica analógica I",
+          "creditos": 4,
+          "requiere": [
+            "Teoría de circuitos DC"
+          ]
+        },
+        {
+          "nombre": "Programación I",
+          "creditos": 3
+        },
+        {
+          "nombre": "Inglés III",
+          "creditos": 0,
+          "requiere": [
+            "Inglés II"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Variable compleja",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo vectorial"
+          ]
+        },
+        {
+          "nombre": "Probabilidad y estadística",
+          "creditos": 3
+        },
+        {
+          "nombre": "Electrónica digital I",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica analógica I"
+          ]
+        },
+        {
+          "nombre": "Electrónica analógica II",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica analógica I"
+          ]
+        },
+        {
+          "nombre": "Programación II",
+          "creditos": 3,
+          "requiere": [
+            "Programación I"
+          ]
+        },
+        {
+          "nombre": "Inglés IV",
+          "creditos": 0,
+          "requiere": [
+            "Inglés III"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Señales y sistemas",
+          "creditos": 4,
+          "requiere": [
+            "Variable compleja",
+            "Ecuaciones diferenciales"
+          ]
+        },
+        {
+          "nombre": "Métodos numéricos",
+          "creditos": 3,
+          "requiere": [
+            "Ecuaciones diferenciales"
+          ]
+        },
+        {
+          "nombre": "Electrónica digital II",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica digital I"
+          ]
+        },
+        {
+          "nombre": "Electrónica analógica III",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica analógica II"
+          ]
+        },
+        {
+          "nombre": "Comunicación lingüística I",
+          "creditos": 2
+        }
+      ],
+      [
+        {
+          "nombre": "Sistemas dinámicos",
+          "creditos": 3,
+          "requiere": [
+            "Señales y sistemas"
+          ]
+        },
+        {
+          "nombre": "Campos electromagnéticos",
+          "creditos": 4,
+          "requiere": [
+            "Física electromagnética"
+          ]
+        },
+        {
+          "nombre": "Electrónica digital III",
+          "creditos": 3,
+          "requiere": [
+            "Electrónica digital II"
+          ]
+        },
+        {
+          "nombre": "Introducción a las telecomunicaciones",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica analógica III",
+            "Variable compleja"
+          ]
+        },
+        {
+          "nombre": "Electiva I ciencias básicas de ingeniería",
+          "creditos": 3
+        }
+      ],
+      [
+        {
+          "nombre": "Control analógico",
+          "creditos": 4,
+          "requiere": [
+            "Sistemas dinámicos"
+          ]
+        },
+        {
+          "nombre": "Procesamiento digital de señales",
+          "creditos": 4,
+          "requiere": [
+            "Señales y sistemas"
+          ]
+        },
+        {
+          "nombre": "Sistemas de telecomunicaciones digitales",
+          "creditos": 4,
+          "requiere": [
+            "Introducción a las telecomunicaciones",
+            "Probabilidad y estadística"
+          ]
+        },
+        {
+          "nombre": "Electiva II ciencias básicas de ingeniería",
+          "creditos": 3
+        },
+        {
+          "nombre": "Técnicas de investigación",
+          "creditos": 2
+        }
+      ],
+      [
+        {
+          "nombre": "Control digital",
+          "creditos": 4,
+          "requiere": [
+            "Control analógico",
+            "Electrónica digital III"
+          ]
+        },
+        {
+          "nombre": "Líneas y antenas",
+          "creditos": 4,
+          "requiere": [
+            "Campos electromagnéticos"
+          ]
+        },
+        {
+          "nombre": "Electrónica industrial",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica analógica II"
+          ]
+        },
+        {
+          "nombre": "Formulación y evaluación de proyectos",
+          "creditos": 2
+        },
+        {
+          "nombre": "Seminario de modalidades de grado",
+          "creditos": 1
+        },
+        {
+          "nombre": "Electiva socio-humanística I",
+          "creditos": 2
+        }
+      ],
+      [
+        {
+          "nombre": "Redes de datos",
+          "creditos": 3
+        },
+        {
+          "nombre": "Instrumentación industrial",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica digital III"
+          ]
+        },
+        {
+          "nombre": "Electiva I ingeniería aplicada",
+          "creditos": 3
+        },
+        {
+          "nombre": "Electiva II ingeniería aplicada",
+          "creditos": 3
+        },
+        {
+          "nombre": "Trabajo de grado I",
+          "creditos": 3,
+          "requiere": [
+            "Seminario de modalidades de grado"
+          ]
+        },
+        {
+          "nombre": "Medio ambiente",
+          "creditos": 1
+        },
+        {
+          "nombre": "Deporte formativo",
+          "creditos": 0
+        }
+      ],
+      [
+        {
+          "nombre": "Electiva III ingeniería aplicada",
+          "creditos": 3
+        },
+        {
+          "nombre": "Electiva IV ingeniería aplicada",
+          "creditos": 3
+        },
+        {
+          "nombre": "Electiva V ingeniería aplicada",
+          "creditos": 3
+        },
+        {
+          "nombre": "Fundamentos de administración",
+          "creditos": 2
+        },
+        {
+          "nombre": "Trabajo de grado II",
+          "creditos": 3,
+          "requiere": [
+            "Trabajo de grado I"
+          ]
+        },
+        {
+          "nombre": "Electiva socio-humanística II",
+          "creditos": 2
+        }
+      ]
+    ],
+    "oficial": true
+  }
+]

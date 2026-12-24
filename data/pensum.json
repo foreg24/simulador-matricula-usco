@@ -1,0 +1,3110 @@
+[
+  {
+    "id": "administracion-de-empresas",
+    "nombre": "Administracion de Empresas",
+    "semestres": [
+      [
+        "Fundamentos de Administración",
+        "Economía de la Empresa",
+        "Contabilidad General",
+        "Matemática I",
+        "Comunicación Lingüística",
+        "Constitución Política",
+        "Electiva de Contexto I"
+      ],
+      [
+        "Procesos Administrativos",
+        "Macroeconomía",
+        "Matemática II",
+        "Legislación Comercial",
+        "Teoría del conocimiento",
+        "Ética",
+        "Electiva de Contexto II"
+      ],
+      [
+        "Desarrollo Organizacional",
+        "Costos",
+        "Estadística Descriptiva",
+        "Legislación Laboral",
+        "Metodología y Téc. de Investig.",
+        "Sociología Organizacional",
+        "Electiva de Contexto III"
+      ],
+      [
+        "Psicología Organizacional",
+        "Política Económica Colombiana",
+        "Presupuesto",
+        "Mercados I",
+        "Estadística Inferencial",
+        "Medio Ambiente",
+        "Electiva de Contexto IV"
+      ],
+      [
+        "Iniciativa Empresarial I",
+        "Relaciones Industriales",
+        "Algebra y Prog. Lineal",
+        "Mercados II",
+        "Sistemas de Información",
+        "Seminario de Investigación",
+        "Electiva de Contexto V"
+      ],
+      [
+        "Iniciativa Empresarial II",
+        "Administración Agropecuaria",
+        "Matemática Financiera",
+        "Investigación de Operaciones",
+        "Ingeniería de la producción",
+        "Electiva de Contexto VI"
+      ],
+      [
+        "Agroindustria",
+        "Formulación y Evaluación de Proyectos",
+        "Análisis Financiero",
+        "Administración de la Producción",
+        "Negocios Internacionales",
+        "Gestión Ambiental",
+        "Electiva de Contexto VII"
+      ],
+      [
+        "Política de Empresas",
+        "Administración y Finanzas Públicas",
+        "Planificación Regional",
+        "Gerencia Financiera",
+        "Legislación Tributaria",
+        "Electiva de Contexto VIII"
+      ],
+      [
+        "Auditoría Administrativa",
+        "Práctica Administrativa",
+        "Electiva de Profundización I",
+        "Electiva de Profundización II",
+        "Electiva de Profundización III"
+      ]
+    ]
+  },
+  {
+    "id": "administracion-financiera",
+    "nombre": "Administración Financiera",
+    "semestres": [
+      [
+        "Matemáticas I",
+        "Fundamentos de Administración",
+        "Economía de la Empresa",
+        "Contabilidad General",
+        "Constitución Política",
+        "Electiva institucional I"
+      ],
+      [
+        "Matemáticas II",
+        "Procesos Administrativos",
+        "Costos para la toma de decisiones",
+        "Introducción a las Finanzas",
+        "Legislación Comercial",
+        "Comunicación Lingüística",
+        "Electiva institucional II"
+      ],
+      [
+        "Estadística Descriptiva",
+        "Macroeconomía",
+        "Matemáticas Financieras",
+        "Presupuesto y Planificación Financiera",
+        "Herramientas informáticas con Aplicaciones Financieras",
+        "Medio Ambiente",
+        "Electiva de contexto I"
+      ],
+      [
+        "Estadística Inferencial",
+        "Diagnostico Organizacional",
+        "Sistema Financiero Colombiano",
+        "Análisis Financiero",
+        "Gestión Financiera",
+        "Teoría del Conocimiento",
+        "Ética",
+        "Electiva de contexto II"
+      ],
+      [
+        "Gestión de Riesgo Financiero",
+        "Finanzas en Valoración de Empresa",
+        "Formulación y Evaluación de Proyectos",
+        "Legislación Tributaria",
+        "Metodología y Técnicas de Investigación",
+        "Inglés Técnico I",
+        "Electiva de Contexto III"
+      ],
+      [
+        "Programación Lineal",
+        "Administración y Gerencia Financiera",
+        "Evaluación Económica y Financiera de Proyectos",
+        "Seminario de Investigación",
+        "Gestión Ambiental",
+        "Inglés Técnico II",
+        "Electiva de Contexto IV"
+      ],
+      [
+        "Investigación de Operaciones",
+        "Negocios Internacionales",
+        "Mercados Financieros y de Capitales",
+        "Gerencia Prospectiva y Emprendimiento",
+        "Legislación Laboral",
+        "Taller Crítico para Economía y Finanzas",
+        "Electiva de Contexto V",
+        "Electiva de Contexto VI"
+      ],
+      [
+        "Lógica Matemática",
+        "Auditoría Financiera",
+        "Negocios Financieros Electrónicos",
+        "Marketing Integral",
+        "Legislación Financiera"
+      ],
+      [
+        "Práctica Empresarial",
+        "Simulador Gerencial y Financiero",
+        "Electiva de Profundización I",
+        "Electiva de Profundización II",
+        "Electiva de Profundización III"
+      ]
+    ]
+  },
+  {
+    "id": "administracion-turistica-y-hotelera",
+    "nombre": "Administración Turística y Hotelera",
+    "semestres": [
+      [
+        "Fundamentos en turismo",
+        "Matemáticas I",
+        "Contabilidad general",
+        "Economía de la empresa",
+        "Comunicación lingüística",
+        "Constitución política",
+        "Electiva de contexto I"
+      ],
+      [
+        "Sujeto del turismo",
+        "Gestión y administración de empresas turísticas",
+        "Fundamentos de administración",
+        "Matemáticas II",
+        "Macroeconomía",
+        "Ética",
+        "Electiva de contexto II"
+      ],
+      [
+        "Gestión de hoteles pequeños y medianos",
+        "Proceso administrativo",
+        "Gestión de abastecimiento y distribución",
+        "Estadística descriptiva",
+        "Costos y presupuesto",
+        "Teoría del conocimiento",
+        "Electiva de contexto III"
+      ],
+      [
+        "Gerencia del talento humano",
+        "Estadística inferencial",
+        "Mercadeo turístico",
+        "Legislación turística, hotelera y ambiental",
+        "Metodología y técnicas de investigación",
+        "Electiva de contexto IV",
+        "Legislación laboral"
+      ],
+      [
+        "Geografía y cultura del turismo",
+        "Sistema de información geográfica",
+        "Creación de productos y empresas turísticas",
+        "Programación lineal",
+        "Inglés V",
+        "Seminario de investigación",
+        "Medio ambiente",
+        "Electiva de contexto V"
+      ],
+      [
+        "Desarrollo sostenible y turismo rural",
+        "Servicios de alimentos y bebidas",
+        "Prospectiva estratégica",
+        "Logística de eventos y servicios",
+        "Matemática financiera",
+        "Inglés VI",
+        "Gestión ambiental",
+        "Electiva de contexto VI"
+      ],
+      [
+        "Práctica en hotelería",
+        "Formulación y evaluación de proyectos",
+        "Procesos económicos territoriales",
+        "Negocios internacionales",
+        "Inglés VII",
+        "Francés I",
+        "Electiva de contexto VII"
+      ],
+      [
+        "Práctica en turismo",
+        "Inglés VIII",
+        "Electiva de profundización I",
+        "Electiva de profundización II",
+        "Electiva de profundización III",
+        "Electiva de contexto VIII"
+      ]
+    ]
+  },
+  {
+    "id": "antropologia",
+    "nombre": "Antropología",
+    "semestres": [
+      [
+        "Introducción a la antropología",
+        "Epistemología de las ciencias sociales",
+        "Geografía física y humana de Colombia",
+        "Lectura y escritura",
+        "Electiva Institucional I",
+        "Electiva de Facultad I"
+      ],
+      [
+        "Introducción a la arqueología",
+        "Pensamiento antropológico I",
+        "Fundamentos de Biología",
+        "Historia de Colombia",
+        "Comunicación lingüística",
+        "Electiva Institucional II"
+      ],
+      [
+        "Antropología y Arqueología de Colombia",
+        "Pensamiento antropológico II",
+        "Bioantropología",
+        "Ecología y sociedad",
+        "Organización social y parentesco",
+        "Lenguaje y sociedad"
+      ],
+      [
+        "Antropología y arqueología regional",
+        "Teoría social I",
+        "Arqueología social",
+        "Estadística social",
+        "Electiva de Facultad II",
+        "Electiva Específica I"
+      ],
+      [
+        "Bioarqueología",
+        "Teoría social II",
+        "Métodos y técnicas de investigación arqueológica",
+        "Métodos y técnicas de investigación en ciencias sociales",
+        "Electiva de Facultad III",
+        "Electiva Específica II"
+      ],
+      [
+        "Métodos y técnicas de investigación antropológicas",
+        "Laboratorio de arqueología",
+        "Teoría social contemporánea",
+        "Ética",
+        "Electiva Específica III"
+      ],
+      [
+        "Seminario de antropología I",
+        "Seminario gestión del patrimonio cultural I",
+        "Práctica de campo etnográfica",
+        "Práctica de campo en gestión de patrimonio cultural I",
+        "Constitución Política"
+      ],
+      [
+        "Seminario de antropología II",
+        "Práctica de campo antropológica",
+        "Seminario gestión del patrimonio cultural II",
+        "Práctica de campo en gestión de patrimonio cultural II",
+        "Medio ambiente",
+        "Electiva Específica IV"
+      ],
+      [
+        "Seminario de investigación - Trabajo de Grado I",
+        "Electiva Específica V"
+      ],
+      [
+        "Seminario de investigación - Trabajo de Grado II",
+        "Electiva Específica VI"
+      ]
+    ]
+  },
+  {
+    "id": "biologia-aplicada",
+    "nombre": "Biología Aplicada",
+    "semestres": [
+      [
+        "Biología General",
+        "Química General",
+        "Física General",
+        "Matemáticas Fundamentales"
+      ],
+      [
+        "Biología Celular",
+        "Cálculo Diferencial",
+        "Química Orgánica",
+        "Biofísica I",
+        "Deporte formativo"
+      ],
+      [
+        "Cálculo Integral",
+        "Bioquímica Estructural",
+        "Biofísica II",
+        "Biología de Invertebrados",
+        "Botánica"
+      ],
+      [
+        "Estadística y Probabilidad",
+        "Bioquímica Metabólica",
+        "Biología de Vertebrados",
+        "Fisiología Vegetal",
+        "Comunicación lingüística"
+      ],
+      [
+        "Diseño Experimental",
+        "Microbiología Aplicada",
+        "Taxonomía de Embriofitas Basales",
+        "Biología del Desarrollo",
+        "Principios de Sistemática"
+      ],
+      [
+        "Fisiología Animal",
+        "Bioinformática",
+        "Biología Molecular",
+        "Taxonomía de Espermatófitos",
+        "Ética",
+        "Constitución Política"
+      ],
+      [
+        "Historia Natural",
+        "Ecología",
+        "Genética",
+        "Metodología de la Investigación",
+        "Electiva de profundización I",
+        "Electiva de profundización II"
+      ],
+      [
+        "Geociencias",
+        "Medio Ambiente",
+        "Seminario de Investigación",
+        "Fundamentos de Administración",
+        "Electiva de profundización III",
+        "Electiva de profundización IV"
+      ],
+      [
+        "Biología de la Conservación",
+        "Trabajo de Grado I",
+        "Electiva de profundización V",
+        "Electiva de Programa I",
+        "Fundamentos de Economía",
+        "Electiva Socio Humanística I"
+      ],
+      [
+        "Evolución",
+        "Trabajo de Grado II",
+        "Electiva de Programa II",
+        "Electiva de profundización VI",
+        "Electiva Comp. Económicoadministrativo",
+        "Electiva Socio Humanística II"
+      ]
+    ]
+  },
+  {
+    "id": "ciencia-politica",
+    "nombre": "Ciencia Política",
+    "semestres": [
+      [
+        "Introducción a la Ciencia Política",
+        "Filosofía Política Clásica",
+        "Sociología",
+        "Historia Política y Económica de Colombia",
+        "Comunicación Lingüística",
+        "Electiva Institucional I"
+      ],
+      [
+        "Teoría del Estado",
+        "Teoría del Poder",
+        "Derecho Constitucional Colombiano",
+        "Sociología Política",
+        "Historia y Pensamiento Político Latinoamericano",
+        "Ética",
+        "Electiva Institucional II"
+      ],
+      [
+        "Teorías de la Democracia",
+        "Teoría de las relaciones internacionales",
+        "Derecho Administrativo",
+        "Fundamentos de Economía",
+        "Formación del Mundo Contemporáneo",
+        "Medio Ambiente",
+        "Epistemología"
+      ],
+      [
+        "Cultura Política",
+        "Teoría Política Contemporánea",
+        "Derechos Humanos y DIH",
+        "Economía Política",
+        "Antropología Política",
+        "Fundamentos de Investigación",
+        "Electiva de Facultad I"
+      ],
+      [
+        "Sistema Político Colombiano",
+        "Teorías del desarrollo",
+        "Teorías de las Políticas Públicas",
+        "Historia Política y Económica de la Región Surcolombiana",
+        "Métodos cuantitativos",
+        "Electiva de Facultad II"
+      ],
+      [
+        "Profesional Flexible Teoría y Análisis Político I: Partidos Políticos y Sistemas Electorales",
+        "Profesional Flexible Gobierno y Políticas Públicas I: Administración Pública",
+        "Profesional Flexible Gobierno y Políticas Públicas II: Planeación y Gestión Territorial",
+        "Profesional Flexible Estudios Surcolombianos I: Análisis sociocultural de la Región Surcolombiana",
+        "Métodos cualitativos",
+        "Electiva Programa I"
+      ],
+      [
+        "Profesional Flexible Teoría y Análisis Político II: Acciones Colectivas y Movimientos Sociales",
+        "Profesional Flexible Gobierno y Políticas Públicas III: Régimen y Ordenamiento Territorial",
+        "Profesional Flexible Gobierno y Políticas Públicas IV: Proceso de las Políticas Públicas",
+        "Profesional Flexible Estudios Surcolombianos II: Globalización y Región Surcolombiana",
+        "Análisis de Coyuntura Política",
+        "Electiva Programa II"
+      ],
+      [
+        "Profesional Flexible Teoría y Análisis Político III: Teorías sobre el Conflicto y su Transformación",
+        "Profesional Flexible Gobierno y Políticas Públicas V: Seguimiento y Evaluación de Políticas Públicas",
+        "Profesional Flexible Gobierno y Políticas Públicas VI: Formulación y evaluación de Proyectos",
+        "Profesional Flexible Estudios Surcolombianos III: Conflicto y Paz en la Región Surcolombiana",
+        "Seminario de investigación",
+        "Electiva Programa III"
+      ],
+      [
+        "Profesional Flexible Teoría y Análisis Político IV: Geopolítica",
+        "Profesional Flexible Estudios Surcolombianos IV: Cooperación Internacional e Integración Regional",
+        "Práctica profesional I",
+        "Electiva de programa IV"
+      ],
+      [
+        "Práctica Profesional II",
+        "Electiva Programa V"
+      ]
+    ]
+  },
+  {
+    "id": "comunicacion-social-y-periodismo",
+    "nombre": "Comunicación Social y Periodismo",
+    "semestres": [
+      [
+        "Teorías de la comunicación I",
+        "Comunicación y sociedad I",
+        "Introducción a la investigación",
+        "Historia local y regional",
+        "Escritura I",
+        "Oralidad",
+        "Electiva CSP I",
+        "Medio ambiente"
+      ],
+      [
+        "Ciencias sociales y comunicación",
+        "Comunicación y sociedad II",
+        "Historia nacional y global",
+        "Escritura II",
+        "Taller de imagen fija",
+        "electiva CSP II",
+        "Ética",
+        "Electiva institucional II"
+      ],
+      [
+        "Teorías de la comunicación II",
+        "Semiótica",
+        "Géneros periodísticos narrativos",
+        "Taller de imagen en movimiento",
+        "Taller de lenguaje y producción sonora",
+        "Epistemología de comunidades y organizaciones",
+        "Escuelas de comunicación",
+        "Electiva CSP III"
+      ],
+      [
+        "Géneros informativos",
+        "Narrativas sonoras y audiovisuales",
+        "Comunicación digital",
+        "Metodologías para la interacción",
+        "Contextos de comunidades y organizaciones",
+        "Electiva CSP IV"
+      ],
+      [
+        "Investigación I",
+        "Producción de medios sonoros y audiovisuales",
+        "Discursos y prácticas",
+        "Diagnóstico y poder",
+        "Electiva CSP V",
+        "Electiva FCSH I"
+      ],
+      [
+        "Estadísticas de las ciencias sociales",
+        "Investigación II",
+        "Lenguajes y narrativas transmedia",
+        "Estrategias comunicativas",
+        "Sistematización de estrategias"
+      ],
+      [
+        "Taller de grado",
+        "Producción transmedia",
+        "Gestión de proyectos comunicacionales",
+        "Creación y gerencia de organizaciones comunicativas",
+        "Electiva CSP VI",
+        "Electiva FCSH II"
+      ],
+      [
+        "Prácticas profesionales"
+      ]
+    ]
+  },
+  {
+    "id": "contaduria-publica",
+    "nombre": "Contaduría Pública",
+    "semestres": [
+      [
+        "Contabilidad General",
+        "Introducción a la contaduría",
+        "Constitución Política",
+        "Economía de la empresa",
+        "Matemáticas I",
+        "Comunicación Lingüística I",
+        "Ética",
+        "Legislación laboral",
+        "Electiva Institucional I"
+      ],
+      [
+        "Activos",
+        "Macroeconomía",
+        "Matemáticas II",
+        "Legislación Comercial",
+        "Teoría del conocimiento",
+        "Fundamento de administración",
+        "Electiva Institucional II",
+        "Deporte Formativo"
+      ],
+      [
+        "Pasivos",
+        "Estadística Descriptiva",
+        "Metodología y Tecn. de Invest",
+        "Medio Ambiente",
+        "Proceso Administrativo",
+        "Legis Contable y Prof",
+        "Gestión Ambiental",
+        "Electiva de Contexto"
+      ],
+      [
+        "Patrimonio",
+        "Costos por absorción",
+        "Presupuesto y contabilidad gub",
+        "Estadística Inferencial",
+        "Seminario de Investigación",
+        "Electiva de Contexto"
+      ],
+      [
+        "Estados financieros",
+        "Costos predeterminados",
+        "Sistemas de información",
+        "Bases gravables de los impuestos",
+        "Algebra y Program. Lineal",
+        "Electiva de Contexto"
+      ],
+      [
+        "Laboratorio Contable",
+        "Presupuesto Privado",
+        "Fundamentos de Auditoria",
+        "Retención y procedimiento tributario",
+        "Matemática Financiera",
+        "Electiva de Contexto"
+      ],
+      [
+        "Subordinadas",
+        "Diagnóstico y Planeación",
+        "Práctica de auditoría",
+        "Auditoría de Sistemas",
+        "Negocios Internacionales",
+        "Electiva de Contexto"
+      ],
+      [
+        "Administración financiera",
+        "Revisoría y Control fiscal",
+        "Formulación y Evaluación de Proyectos",
+        "Electiva de Profundización I",
+        "Electiva de Profundización II",
+        "Electiva de Profundización III",
+        "Electiva de Contexto"
+      ]
+    ]
+  },
+  {
+    "id": "derecho",
+    "nombre": "Derecho",
+    "semestres": [
+      [
+        "Teoría del derecho",
+        "Introducción al derecho",
+        "Sociología",
+        "Epistemología",
+        "Teoría del Estado",
+        "Ideas políticas",
+        "Economía Política",
+        "Historia del Derecho"
+      ],
+      [
+        "Derecho Humanos y Derecho Internacional Humanitario",
+        "Derecho civil personas",
+        "Teoría constitucional general",
+        "Sociología jurídica",
+        "Derecho comercial general",
+        "Economía colombiana",
+        "Lógica jurídica"
+      ],
+      [
+        "Derecho constitucional colombiano",
+        "Bienes",
+        "Teoría general de la investigación",
+        "Derecho internacional público y privado",
+        "Filosofía del derecho",
+        "Teoría del negocio jurídico"
+      ],
+      [
+        "Obligaciones",
+        "Argumentación jurídica",
+        "Seminario de investigación I",
+        "Derecho penal general",
+        "Derecho administrativo general",
+        "Sociedades",
+        "Derecho de Familia"
+      ],
+      [
+        "Derecho administrativo colombiano",
+        "Teoría general del proceso",
+        "Derecho penal especial I",
+        "Derecho laboral individual",
+        "Contratos",
+        "Seminario de investigación II"
+      ],
+      [
+        "Derecho administrativo colombiano",
+        "Contratos",
+        "Derecho procesal civil",
+        "Derecho penal especial II",
+        "Ttitulos valores",
+        "Derecho laboral colectivo",
+        "Derecho procesal constitucional",
+        "Electiva I",
+        "Electiva II"
+      ],
+      [
+        "Derecho procesal administrativo",
+        "Responsabilidad",
+        "Derecho procesal laboral",
+        "Derecho procesal penal",
+        "Consultorio jurídico I",
+        "Electiva III",
+        "Electiva IV"
+      ],
+      [
+        "Responsabilidad Profesional",
+        "Mecanismos de solución de conflicto",
+        "Derecho Probatorio",
+        "Sucesiones",
+        "Consultorio jurídico II",
+        "Electiva V",
+        "Electiva VI",
+        "Electiva VII"
+      ],
+      [
+        "Seguridad social",
+        "Consultorio jurídico III",
+        "Centro de conciliación I",
+        "Electiva VIII"
+      ],
+      [
+        "Consultorio jurídico IV",
+        "Centro de conciliación II"
+      ]
+    ]
+  },
+  {
+    "id": "economia",
+    "nombre": "Economía",
+    "semestres": [
+      [
+        "Historia del pensamiento económico I",
+        "Fundamentos de economía",
+        "Matemáticas I",
+        "Contabilidad general",
+        "Constitución política",
+        "Comunicación lingüística",
+        "Electiva institucional I"
+      ],
+      [
+        "Economía de la empresa",
+        "Matemáticas II",
+        "Legislación laboral",
+        "Fundamentos de administración",
+        "Medio ambiente",
+        "Ética",
+        "Electiva institucional II"
+      ],
+      [
+        "Microeconomía I",
+        "Macroeconomía I",
+        "Economía matemática",
+        "Estadística descriptiva",
+        "Electiva de contexto"
+      ],
+      [
+        "Microeconomía II",
+        "Macroeconomía II",
+        "Estadística inferencial",
+        "Gestión ambiental",
+        "Teoría del conocimiento",
+        "Electiva de contexto"
+      ],
+      [
+        "Microeconomía III",
+        "política económica",
+        "Programación lineal",
+        "Proceso administrativo",
+        "Matemática financiera",
+        "Electiva de contexto"
+      ],
+      [
+        "Crecimiento económico",
+        "Medición económica",
+        "Econometría I",
+        "Negocios internacionales",
+        "Taller de software estadístico",
+        "Electiva de contexto"
+      ],
+      [
+        "Historia económica universal",
+        "Desarrollo económico",
+        "Econometría II",
+        "Formulación y evaluación de proyectos",
+        "Metodologías y técnicas de investigación",
+        "Electiva de contexto"
+      ],
+      [
+        "Historia económica colombiana",
+        "Historia del pensamiento económico II",
+        "Política social",
+        "Economía internacional",
+        "Seminario de investigación",
+        "Electiva de contexto"
+      ],
+      [
+        "Economía colombiana",
+        "Economía y territorio",
+        "Electiva de profundización I",
+        "Electiva de profundización II",
+        "Electiva de profundización II"
+      ],
+      [
+        "Modalidad de grado"
+      ]
+    ]
+  },
+  {
+    "id": "enfermeria",
+    "nombre": "Enfermería",
+    "semestres": [
+      [
+        "Bioquímica",
+        "Biología",
+        "Psicología evolutiva y del desarrollo humano",
+        "Socioantropología",
+        "Embriología y genética",
+        "Bases conceptuales de enfermería"
+      ],
+      [
+        "Morfofisiología I",
+        "Microbiología y parasitología",
+        "Salud familiar",
+        "Inmunología",
+        "Educación para la salud",
+        "Bioestadística"
+      ],
+      [
+        "Morfofisiología II",
+        "Fisiopatología",
+        "Fundamentos para el cuidado de la salud"
+      ],
+      [
+        "Farmacología básica",
+        "Salud pública",
+        "Epidemiología",
+        "Epistemología"
+      ],
+      [
+        "Fundamentos bioéticos en enfermería",
+        "Metodología de la investigación",
+        "Cuidado de la salud del adulto en situaciones crónicas"
+      ],
+      [
+        "Cuidado de la salud el adulto en situaciones quirúrgicas y críticas",
+        "Seminario de investigación I"
+      ],
+      [
+        "Cuidado de la salud a la mujer, la gestante y al recién nacido",
+        "Seminario de investigación II"
+      ],
+      [
+        "Cuidado de la salud del niño y del adolescente",
+        "Seminario de investigación III"
+      ],
+      [
+        "Práctica profesional clínica y comunitaria"
+      ]
+    ]
+  },
+  {
+    "id": "fisica",
+    "nombre": "Física",
+    "semestres": [
+      [
+        "Fundamentos de Física",
+        "Fundamentos de Matemáticas",
+        "Fundamentos de Biología",
+        "Fundamentos de Química",
+        "Comunicación lingüística"
+      ],
+      [
+        "Mecánica I",
+        "Cálculo diferencial",
+        "Epistemología de las Ciencias",
+        "Constitución política",
+        "Medio ambiente",
+        "Electiva institucional I"
+      ],
+      [
+        "Mecánica II",
+        "Laboratorio de Mecánica I",
+        "Cálculo integral",
+        "Electricidad y magnetismo",
+        "Electiva institucional II"
+      ],
+      [
+        "Electrónica",
+        "Laboratorio de Mecánica II",
+        "Laboratorio de electricidad y magnetismo",
+        "Ecuaciones diferenciales",
+        "Ética y Bioética"
+      ],
+      [
+        "Termodinámica",
+        "Mecánica clásica",
+        "Métodos matemáticos para Físicos I",
+        "Ondas"
+      ],
+      [
+        "Métodos matemáticos para Físicos II",
+        "Física moderna",
+        "Física computacional I",
+        "Laboratorio de ondas"
+      ],
+      [
+        "Mecánica cuántica I",
+        "Teoría electromagnética I",
+        "Física computacional II",
+        "Seminario de investigación"
+      ],
+      [
+        "Mecánica cuánticaII",
+        "Teoría electromagnética II",
+        "Física atómica",
+        "Energías alternativas"
+      ],
+      [
+        "Electiva Disciplinar de Física I",
+        "Electiva Disciplinar de Física II",
+        "Didáctica de la Física I",
+        "Mecánica Estadística",
+        "Física nuclear"
+      ],
+      [
+        "Física del estado sólido",
+        "Electiva Disciplinar de Física III Avanzado",
+        "Didáctica de la Física I",
+        "Proyecto de investigación en Física"
+      ]
+    ]
+  },
+  {
+    "id": "ingenieria-agricola",
+    "nombre": "Ingeniería Agrícola",
+    "semestres": [
+      [
+        "Cálculo Diferencial",
+        "Física Mecánica",
+        "Fundamentos de Programación",
+        "Química General",
+        "Introducción a la Ingeniería Agrícola",
+        "Comunicación Lingüística"
+      ],
+      [
+        "Cálculo Integral",
+        "Física Electromagnética",
+        "Algebra Lineal",
+        "Bioquímica",
+        "Biología General",
+        "Constitución Política"
+      ],
+      [
+        "Cálculo Vectorial",
+        "Estática",
+        "Probabilidad y Estadística",
+        "Dibujo de Ingeniería",
+        "Termodinámica",
+        "Electiva socio-humanística I",
+        "Ética"
+      ],
+      [
+        "Ecuaciones Diferenciales",
+        "Mecánica de Fluidos",
+        "Métodos Numéricos",
+        "Fisiología Vegetal",
+        "Dinámica",
+        "Electiva Socio-humanística II"
+      ],
+      [
+        "Fundamentos de Sistemas Dinámicos",
+        "Resistencia de Materiales",
+        "Ecología",
+        "Transferencia de Calor",
+        "Topografía",
+        "Electiva I (ciencias básicas)"
+      ],
+      [
+        "Hidráulica",
+        "Mecánica de Suelos",
+        "Suelos",
+        "Geomática",
+        "Fundamentos de Economía",
+        "Producción Agrícola",
+        "Electiva I (Ciencias Básicas de Ingeniería)"
+      ],
+      [
+        "Análisis de Estructuras",
+        "Hidrología",
+        "Simulación",
+        "Manejo y Conservación de Productos Agropecuarios",
+        "Elementos de Máquinas",
+        "Electiva II (Ciencias Básicas de Ingeniería)"
+      ],
+      [
+        "Materiales de Construcción",
+        "Drenajes Agrícolas",
+        "Ingeniería de Riegos I",
+        "Secado de Productos Biológicos",
+        "Fuentes de Potencia",
+        "Seminario de Modalidades de Grado",
+        "Electiva I (Ingeniería Aplicada)"
+      ],
+      [
+        "Diseño de Estructuras",
+        "Construcciones Rurales",
+        "Ingeniería de Riegos II",
+        "Diseño Experimental",
+        "Máquinas Agrícolas",
+        "Electiva II (Ingeniería Aplicada)"
+      ],
+      [
+        "Electiva en Administración o Economía",
+        "Fundamentos de Administración",
+        "Electiva III (Ingeniería Aplicada)",
+        "Electiva IV (Ingeniería Aplicada)",
+        "Electiva V (Ingeniería Aplicada)"
+      ]
+    ]
+  },
+  {
+    "id": "ingenieria-agroindustrial",
+    "nombre": "Ingeniería Agroindustrial",
+    "semestres": [
+      [
+        "Cálculo diferencial",
+        "Física mecánica",
+        "Química general",
+        "Dibujo de ingeniería",
+        "Introducción a la ingeniería agroindustrial",
+        "Constitución política",
+        "Comunicación lingüística"
+      ],
+      [
+        "Cálculo integral",
+        "Física electromagnética",
+        "Bioquímica",
+        "Biología general",
+        "Álgebra lineal"
+      ],
+      [
+        "Cálculo vectorial",
+        "Termodinámica",
+        "Sistemas productivos agrícolas",
+        "Electiva Co-SH (I)",
+        "Dibujo de planos Arquitectura y mecánicos",
+        "Introducción a la programación"
+      ],
+      [
+        "Ecuaciones diferenciales",
+        "Mecánica de fluidos",
+        "Métodos numéricos",
+        "Microbiología General",
+        "Producción pecuaria y acuícola",
+        "Fundamentos de economía",
+        "Ética"
+      ],
+      [
+        "Probabilidad y estadística",
+        "Transferencia de calor",
+        "Fisiología postcosecha",
+        "Química de materias primas",
+        "Electiva Emprendimiento e innovación",
+        "Electiva CB"
+      ],
+      [
+        "Contabilidad administrativa",
+        "Balance de materia y energía",
+        "Biotecnología",
+        "Agroindustria rural",
+        "Aseguramiento de la calidad",
+        "Electiva CBI I"
+      ],
+      [
+        "Contabilidad de costos",
+        "Transferencia de masa",
+        "Almacenamiento de productos agropecuarios",
+        "Fundamentos de administración",
+        "Planeación y control de producción",
+        "Medio Ambiente",
+        "Electiva CBI II"
+      ],
+      [
+        "Mercadeo y comercio internacional",
+        "Tecnología de café y cacao",
+        "Procesos industriales fruver",
+        "Formulación y evaluación de proyectos Agroindustriales",
+        "Diseño de plantas agroindustriales",
+        "Seminario de grado",
+        "Electiva Co-SH"
+      ],
+      [
+        "Procesos industriales cárnicos",
+        "Electiva IA (I)",
+        "Procesos industriales lácteos",
+        "Gestión ambiental agroindustrial",
+        "Electiva IA (II)",
+        "Electiva IA (III)"
+      ],
+      [
+        "Procesos industriales granos y semillas",
+        "Industrialización de productos no alimentarios",
+        "Electiva IA IV",
+        "Electiva IA V"
+      ]
+    ]
+  },
+  {
+    "id": "ingenieria-civil",
+    "nombre": "Ingeniería Civil",
+    "semestres": [
+      [
+        "Cálculo Diferencial",
+        "Física Mecánica",
+        "Dibujo Ingeniería",
+        "Química General",
+        "Introducción Ing. Civil",
+        "Constitución Política",
+        "Comunicación Lingüística"
+      ],
+      [
+        "Cálculo Integral",
+        "Física Electromagnética",
+        "Dibujo Ing. Civil",
+        "Álgebra Lineal",
+        "Biología General",
+        "Electiva de Facultad I"
+      ],
+      [
+        "Cálculo Vectorial",
+        "Estática",
+        "Probabilidad y Estadística",
+        "Fundamentos de Programación",
+        "Ética",
+        "Medio Ambiente",
+        "Electiva de Facultad II"
+      ],
+      [
+        "Ecuaciones Diferenciales",
+        "Mecánica de Fluidos",
+        "Resistencia de Materiales",
+        "Topografía",
+        "Métodos Numéricos",
+        "Electiva de contexto B"
+      ],
+      [
+        "Matemáticas especiales",
+        "Hidrología",
+        "Geología para ingenieros",
+        "Materiales de construcción",
+        "Fundamentos de economía",
+        "Electiva de contexto B.I (1)"
+      ],
+      [
+        "Análisis de estructuras civil",
+        "Hidráulica",
+        "Mecánica de suelos",
+        "Diseño geométrico de vías",
+        "Tecnología del concreto",
+        "Fundamentos de administración"
+      ],
+      [
+        "Concreto I",
+        "Estructuras Hidráulicas",
+        "Ingeniería de Cimentaciones",
+        "Construcción de Edificaciones",
+        "Formulación y Evaluación de Proyectos",
+        "Electiva de contextos B.1 (II)"
+      ],
+      [
+        "Concreto II",
+        "Acueductos y Alcantarillados",
+        "Ingeniería de Pavimentos",
+        "Presupuestos y Programación",
+        "Gestión Ambiental para Ing. Civil",
+        "Seminario Modalidad Grado",
+        "Electiva de contexto E.A"
+      ],
+      [
+        "Estructuras Metálicas",
+        "Puentes",
+        "Equipos y Mov. de Tierra",
+        "Electiva I.A (I)",
+        "Electiva I.A (II)"
+      ],
+      [
+        "Electiva I.A. (III)",
+        "Electiva I.A. (IV)",
+        "Electiva I.A. (V)",
+        "Electiva I.A. (VI)"
+      ]
+    ]
+  },
+  {
+    "id": "ingenieria-de-petroleos",
+    "nombre": "Ingeniería de Petroleos",
+    "semestres": [
+      [
+        "Introducción a la ingeniería",
+        "Cálculo diferencial",
+        "Física mecánica",
+        "Química general",
+        "Dibujo de ingeniería",
+        "Constitución política",
+        "Comunicación lingüística"
+      ],
+      [
+        "Cálculo integral",
+        "Álgebra lineal",
+        "Física electromagnética",
+        "Biología general I",
+        "Biología general II",
+        "Componente flexible"
+      ],
+      [
+        "Cálculo vectorial",
+        "Probabilidad y estadística",
+        "Fundamentos de programación",
+        "Estática",
+        "Electiva I socio-humanística"
+      ],
+      [
+        "Ecuaciones diferenciales",
+        "Métodos numéricos",
+        "Dinámica",
+        "Fisicoquímica",
+        "Mecánica de fluidos",
+        "Electiva ciencias básicas de ingeniería"
+      ],
+      [
+        "Matemáticas especiales",
+        "Estequiometria",
+        "Geología general",
+        "Transferencia de calor",
+        "Electiva II de ciencias básicas de ingeniería",
+        "Electiva en ciencias básicas"
+      ],
+      [
+        "Crudos derivados",
+        "Propiedades de los fluidos de yacimiento",
+        "Perforación",
+        "Fluidos de perforación y complementación",
+        "Geología estructural",
+        "Electiva de formación complementaria en administración",
+        "Medio ambiente"
+      ],
+      [
+        "Análisis de núcleos",
+        "Sedimentología y geología del petróleo",
+        "Fundamentos de administración",
+        "Ingeniería de yacimientos",
+        "Fundamentos de economía",
+        "Ética",
+        "Electiva II en socio-humanística",
+        "Electiva en ingeniería agrícola",
+        "Completamiento y estimulación"
+      ],
+      [
+        "Métodos de producción",
+        "Manejo de producción",
+        "Práctica investigativa",
+        "Registro de pozos",
+        "Análisis de presiones",
+        "Práctica social",
+        "Electiva en formación complementaria en economía"
+      ],
+      [
+        "Métodos recobro",
+        "Ingeniería de gas",
+        "Seminario movilidad de grado",
+        "Electiva II en ingeniería aplicada"
+      ],
+      [
+        "Simulación de yacimientos",
+        "Electiva III en ingeniería aplicada",
+        "Electiva IV en ingeniería aplicada"
+      ]
+    ]
+  },
+  {
+    "id": "ingenieria-de-software",
+    "nombre": "Ingeniería de Software",
+    "semestres": [
+      [
+        {
+          "nombre": "Fundamentos de matemáticas",
+          "creditos": 3
+        },
+        {
+          "nombre": "Introducción a la ingeniería de software",
+          "creditos": 2
+        },
+        {
+          "nombre": "Arquitectura de hardware",
+          "creditos": 3
+        },
+        {
+          "nombre": "Comunicación lingüística",
+          "creditos": 2
+        },
+        {
+          "nombre": "Algorítmica para programación I",
+          "creditos": 3
+        },
+        {
+          "nombre": "Dibujo de ingeniería",
+          "creditos": 2
+        },
+        {
+          "nombre": "Medio ambiente",
+          "creditos": 1
+        },
+        {
+          "nombre": "Inglés I",
+          "creditos": 0
+        }
+      ],
+      [
+        {
+          "nombre": "Cálculo diferencial",
+          "creditos": 4,
+          "requiere": [
+            "Fundamentos de matemáticas"
+          ]
+        },
+        {
+          "nombre": "Álgebra lineal",
+          "creditos": 3
+        },
+        {
+          "nombre": "Sistemas operativos",
+          "creditos": 3,
+          "requiere": [
+            "Arquitectura de hardware"
+          ]
+        },
+        {
+          "nombre": "Algorítmica para programación II",
+          "creditos": 3,
+          "requiere": [
+            "Algorítmica para programación I"
+          ]
+        },
+        {
+          "nombre": "Física mecánica",
+          "creditos": 4
+        },
+        {
+          "nombre": "Constitución política",
+          "creditos": 1
+        },
+        {
+          "nombre": "Inglés II",
+          "creditos": 0,
+          "requiere": [
+            "Inglés I"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Cálculo integral",
+          "creditos": 4,
+          "requiere": [
+            "Cálculo diferencial"
+          ]
+        },
+        {
+          "nombre": "Electiva I (Ciencias básicas)",
+          "creditos": 3
+        },
+        {
+          "nombre": "Redes",
+          "creditos": 3,
+          "requiere": [
+            "Sistemas operativos"
+          ]
+        },
+        {
+          "nombre": "Bases de datos",
+          "creditos": 3,
+          "requiere": [
+            "Sistemas operativos"
+          ]
+        },
+        {
+          "nombre": "Programación orientada a objetos",
+          "creditos": 3,
+          "requiere": [
+            "Algorítmica para programación II"
+          ]
+        },
+        {
+          "nombre": "Física electromagnética",
+          "creditos": 4,
+          "requiere": [
+            "Física mecánica"
+          ]
+        },
+        {
+          "nombre": "Inglés III",
+          "creditos": 0,
+          "requiere": [
+            "Inglés II"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Cálculo vectorial",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo integral"
+          ]
+        },
+        {
+          "nombre": "Computación física",
+          "creditos": 4,
+          "requiere": [
+            "Electiva I (Ciencias básicas)",
+            "Redes"
+          ]
+        },
+        {
+          "nombre": "Programación web",
+          "creditos": 3,
+          "requiere": [
+            "Bases de datos",
+            "Programación orientada a objetos"
+          ]
+        },
+        {
+          "nombre": "Biología general",
+          "creditos": 3
+        },
+        {
+          "nombre": "Ética",
+          "creditos": 1
+        },
+        {
+          "nombre": "Electiva I (Ciencias básicas de ingeniería)",
+          "creditos": 3
+        },
+        {
+          "nombre": "Inglés IV",
+          "creditos": 0,
+          "requiere": [
+            "Inglés III"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Ecuaciones diferenciales",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo vectorial"
+          ]
+        },
+        {
+          "nombre": "Probabilidad y estadística",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo vectorial"
+          ]
+        },
+        {
+          "nombre": "Programación de dispositivos móviles",
+          "creditos": 3,
+          "requiere": [
+            "Programación web"
+          ]
+        },
+        {
+          "nombre": "Ingeniería de software",
+          "creditos": 3
+        },
+        {
+          "nombre": "Electiva socio-humanística I",
+          "creditos": 2
+        },
+        {
+          "nombre": "Electiva II (Ciencias básicas de ingeniería)",
+          "creditos": 3
+        },
+        {
+          "nombre": "Inglés especializado para software",
+          "creditos": 2,
+          "requiere": [
+            "Inglés IV"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Electiva socio-humanística II",
+          "creditos": 2
+        },
+        {
+          "nombre": "Proyecto integrador I",
+          "creditos": 3,
+          "requiere": [
+            "Bases de datos"
+          ]
+        },
+        {
+          "nombre": "Ingeniería de software avanzada",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de software"
+          ]
+        },
+        {
+          "nombre": "Lenguajes para la web",
+          "creditos": 3,
+          "requiere": [
+            "Programación web"
+          ]
+        },
+        {
+          "nombre": "Electiva ciencias de la computación I",
+          "creditos": 3
+        },
+        {
+          "nombre": "Ecología",
+          "creditos": 2
+        }
+      ],
+      [
+        {
+          "nombre": "Métodos numéricos",
+          "creditos": 3,
+          "requiere": [
+            "Ecuaciones diferenciales"
+          ]
+        },
+        {
+          "nombre": "Fundamentos de administración",
+          "creditos": 2
+        },
+        {
+          "nombre": "Proyecto integrador II",
+          "creditos": 3,
+          "requiere": [
+            "Proyecto integrador I"
+          ]
+        },
+        {
+          "nombre": "Ingeniería de software orientada a objetos",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de software avanzada"
+          ]
+        },
+        {
+          "nombre": "Computación en el cliente",
+          "creditos": 3,
+          "requiere": [
+            "Lenguajes para la web"
+          ]
+        },
+        {
+          "nombre": "Electiva ciencias de la computación II",
+          "creditos": 3
+        }
+      ],
+      [
+        {
+          "nombre": "Fundamentos de economía",
+          "creditos": 2
+        },
+        {
+          "nombre": "Modalidad de grado",
+          "creditos": 1
+        },
+        {
+          "nombre": "Proyecto integrador III",
+          "creditos": 3,
+          "requiere": [
+            "Proyecto integrador II"
+          ]
+        },
+        {
+          "nombre": "Compiladores",
+          "creditos": 2,
+          "requiere": [
+            "Ingeniería de software orientada a objetos"
+          ]
+        },
+        {
+          "nombre": "Ingeniería de requerimientos",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de software avanzada"
+          ]
+        },
+        {
+          "nombre": "Computación en el servidor",
+          "creditos": 3,
+          "requiere": [
+            "Computación en el cliente"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Electiva desarrollo de software I",
+          "creditos": 3
+        },
+        {
+          "nombre": "Proyecto integrador IV",
+          "creditos": 3,
+          "requiere": [
+            "Proyecto integrador III"
+          ]
+        },
+        {
+          "nombre": "Gestión de proyectos de software",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de requerimientos"
+          ]
+        },
+        {
+          "nombre": "Calidad de software",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de requerimientos"
+          ]
+        },
+        {
+          "nombre": "Electiva ingeniería de software I",
+          "creditos": 3
+        },
+        {
+          "nombre": "Deporte formativo",
+          "creditos": 0
+        }
+      ],
+      [
+        {
+          "nombre": "Legislación informática",
+          "creditos": 2
+        },
+        {
+          "nombre": "Electiva desarrollo de software II",
+          "creditos": 3
+        },
+        {
+          "nombre": "Inteligencia artificial",
+          "creditos": 3,
+          "requiere": [
+            "Ingeniería de software orientada a objetos"
+          ]
+        },
+        {
+          "nombre": "Mantenimiento y pruebas de software",
+          "creditos": 2,
+          "requiere": [
+            "Calidad de software"
+          ]
+        },
+        {
+          "nombre": "Electiva ingeniería de software II",
+          "creditos": 3
+        }
+      ]
+    ],
+    "oficial": true
+  },
+  {
+    "id": "ingenieria-electronica",
+    "nombre": "Ingeniería Electrónica",
+    "semestres": [
+      [
+        {
+          "nombre": "Cálculo diferencial",
+          "creditos": 4
+        },
+        {
+          "nombre": "Física mecánica",
+          "creditos": 4
+        },
+        {
+          "nombre": "Álgebra lineal",
+          "creditos": 3
+        },
+        {
+          "nombre": "Taller de elementos",
+          "creditos": 2
+        },
+        {
+          "nombre": "Dibujo de ingeniería",
+          "creditos": 2
+        },
+        {
+          "nombre": "Introducción a la ingeniería electrónica",
+          "creditos": 2
+        },
+        {
+          "nombre": "Inglés I",
+          "creditos": 0
+        }
+      ],
+      [
+        {
+          "nombre": "Cálculo integral",
+          "creditos": 4,
+          "requiere": [
+            "Cálculo diferencial"
+          ]
+        },
+        {
+          "nombre": "Física electromagnética",
+          "creditos": 4,
+          "requiere": [
+            "Física mecánica"
+          ]
+        },
+        {
+          "nombre": "Electiva ciencias básicas",
+          "creditos": 3
+        },
+        {
+          "nombre": "Teoría de circuitos DC",
+          "creditos": 4,
+          "requiere": [
+            "Taller de elementos",
+            "Álgebra lineal"
+          ]
+        },
+        {
+          "nombre": "Constitución política",
+          "creditos": 1
+        },
+        {
+          "nombre": "Ética",
+          "creditos": 1
+        },
+        {
+          "nombre": "Inglés II",
+          "creditos": 0,
+          "requiere": [
+            "Inglés I"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Cálculo vectorial",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo integral"
+          ]
+        },
+        {
+          "nombre": "Ecuaciones diferenciales",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo integral"
+          ]
+        },
+        {
+          "nombre": "Teoría de circuitos AC",
+          "creditos": 4,
+          "requiere": [
+            "Teoría de circuitos DC",
+            "Cálculo integral"
+          ]
+        },
+        {
+          "nombre": "Electrónica analógica I",
+          "creditos": 4,
+          "requiere": [
+            "Teoría de circuitos DC"
+          ]
+        },
+        {
+          "nombre": "Programación I",
+          "creditos": 3
+        },
+        {
+          "nombre": "Inglés III",
+          "creditos": 0,
+          "requiere": [
+            "Inglés II"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Variable compleja",
+          "creditos": 3,
+          "requiere": [
+            "Cálculo vectorial"
+          ]
+        },
+        {
+          "nombre": "Probabilidad y estadística",
+          "creditos": 3
+        },
+        {
+          "nombre": "Electrónica digital I",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica analógica I"
+          ]
+        },
+        {
+          "nombre": "Electrónica analógica II",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica analógica I"
+          ]
+        },
+        {
+          "nombre": "Programación II",
+          "creditos": 3,
+          "requiere": [
+            "Programación I"
+          ]
+        },
+        {
+          "nombre": "Inglés IV",
+          "creditos": 0,
+          "requiere": [
+            "Inglés III"
+          ]
+        }
+      ],
+      [
+        {
+          "nombre": "Señales y sistemas",
+          "creditos": 4,
+          "requiere": [
+            "Variable compleja",
+            "Ecuaciones diferenciales"
+          ]
+        },
+        {
+          "nombre": "Métodos numéricos",
+          "creditos": 3,
+          "requiere": [
+            "Ecuaciones diferenciales"
+          ]
+        },
+        {
+          "nombre": "Electrónica digital II",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica digital I"
+          ]
+        },
+        {
+          "nombre": "Electrónica analógica III",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica analógica II"
+          ]
+        },
+        {
+          "nombre": "Comunicación lingüística I",
+          "creditos": 2
+        }
+      ],
+      [
+        {
+          "nombre": "Sistemas dinámicos",
+          "creditos": 3,
+          "requiere": [
+            "Señales y sistemas"
+          ]
+        },
+        {
+          "nombre": "Campos electromagnéticos",
+          "creditos": 4,
+          "requiere": [
+            "Física electromagnética"
+          ]
+        },
+        {
+          "nombre": "Electrónica digital III",
+          "creditos": 3,
+          "requiere": [
+            "Electrónica digital II"
+          ]
+        },
+        {
+          "nombre": "Introducción a las telecomunicaciones",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica analógica III",
+            "Variable compleja"
+          ]
+        },
+        {
+          "nombre": "Electiva I ciencias básicas de ingeniería",
+          "creditos": 3
+        }
+      ],
+      [
+        {
+          "nombre": "Control analógico",
+          "creditos": 4,
+          "requiere": [
+            "Sistemas dinámicos"
+          ]
+        },
+        {
+          "nombre": "Procesamiento digital de señales",
+          "creditos": 4,
+          "requiere": [
+            "Señales y sistemas"
+          ]
+        },
+        {
+          "nombre": "Sistemas de telecomunicaciones digitales",
+          "creditos": 4,
+          "requiere": [
+            "Introducción a las telecomunicaciones",
+            "Probabilidad y estadística"
+          ]
+        },
+        {
+          "nombre": "Electiva II ciencias básicas de ingeniería",
+          "creditos": 3
+        },
+        {
+          "nombre": "Técnicas de investigación",
+          "creditos": 2
+        }
+      ],
+      [
+        {
+          "nombre": "Control digital",
+          "creditos": 4,
+          "requiere": [
+            "Control analógico",
+            "Electrónica digital III"
+          ]
+        },
+        {
+          "nombre": "Líneas y antenas",
+          "creditos": 4,
+          "requiere": [
+            "Campos electromagnéticos"
+          ]
+        },
+        {
+          "nombre": "Electrónica industrial",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica analógica II"
+          ]
+        },
+        {
+          "nombre": "Formulación y evaluación de proyectos",
+          "creditos": 2
+        },
+        {
+          "nombre": "Seminario de modalidades de grado",
+          "creditos": 1
+        },
+        {
+          "nombre": "Electiva socio-humanística I",
+          "creditos": 2
+        }
+      ],
+      [
+        {
+          "nombre": "Redes de datos",
+          "creditos": 3
+        },
+        {
+          "nombre": "Instrumentación industrial",
+          "creditos": 4,
+          "requiere": [
+            "Electrónica digital III"
+          ]
+        },
+        {
+          "nombre": "Electiva I ingeniería aplicada",
+          "creditos": 3
+        },
+        {
+          "nombre": "Electiva II ingeniería aplicada",
+          "creditos": 3
+        },
+        {
+          "nombre": "Trabajo de grado I",
+          "creditos": 3,
+          "requiere": [
+            "Seminario de modalidades de grado"
+          ]
+        },
+        {
+          "nombre": "Medio ambiente",
+          "creditos": 1
+        },
+        {
+          "nombre": "Deporte formativo",
+          "creditos": 0
+        }
+      ],
+      [
+        {
+          "nombre": "Electiva III ingeniería aplicada",
+          "creditos": 3
+        },
+        {
+          "nombre": "Electiva IV ingeniería aplicada",
+          "creditos": 3
+        },
+        {
+          "nombre": "Electiva V ingeniería aplicada",
+          "creditos": 3
+        },
+        {
+          "nombre": "Fundamentos de administración",
+          "creditos": 2
+        },
+        {
+          "nombre": "Trabajo de grado II",
+          "creditos": 3,
+          "requiere": [
+            "Trabajo de grado I"
+          ]
+        },
+        {
+          "nombre": "Electiva socio-humanística II",
+          "creditos": 2
+        }
+      ]
+    ],
+    "oficial": true
+  },
+  {
+    "id": "licenciatura-en-ciencias-naturales",
+    "nombre": "Licenciatura en Ciencias Naturales y Educación Ambiental",
+    "semestres": [
+      [
+        "Matemáticas Básicas",
+        "Biología Celular",
+        "Química General",
+        "Historia y Filosofía de la Educación",
+        "Sociología de la Educación",
+        "Inglés I"
+      ],
+      [
+        "Cálculo Diferencial",
+        "Química Inorgánica",
+        "Psicología Gral y Evolutiva",
+        "Competencias comunicativas en español, escritura y argumentación",
+        "Inglés II",
+        "Constitución política",
+        "Biología de las Plantas",
+        "Mecánica"
+      ],
+      [
+        "Cálculo Integral",
+        "Química Analítica",
+        "Práctica Pedagógica – Observación",
+        "Pedagogía",
+        "Termodinámica",
+        "Biología de los Animales"
+      ],
+      [
+        "Estadística Investigativa",
+        "Química Orgánica",
+        "Electromagnetismo y Óptica",
+        "Didáctica de la Biología",
+        "Inglés III",
+        "Electiva Institucional I",
+        "Sistemática",
+        "Ética"
+      ],
+      [
+        "Anatomía y Fisiología Humana",
+        "Bioquímica",
+        "Didáctica de la Física",
+        "Práctica Pedagógica Inmersión",
+        "Psicología del Aprendizaje",
+        "Gestión, Evaluación y Desarrollo"
+      ],
+      [
+        "Biología de los Microorganismos",
+        "Historia de la Ed. Ambiental",
+        "Química Ambiental",
+        "Física Moderna",
+        "Didáctica de la Química",
+        "Epistemología",
+        "Componente Flexible I"
+      ],
+      [
+        "Genética y Evolución",
+        "Gestión y Educación Ambiental",
+        "Práctica Docente I: Educación Primaria e Investigación",
+        "Currículo",
+        "Inglés IV"
+      ],
+      [
+        "Ecología",
+        "Epistemología de las Ciencias Naturales",
+        "Astronomía",
+        "Práctica Docente II: Educación Secundaria, Media o Universitaria e Investigación",
+        "Inglés V"
+      ],
+      [
+        "Ed. Ambiental y Ed. en Ciencias Naturales",
+        "Práctica Docente III: Social Comunitaria y Educación Ambiental e Investigación",
+        "Inglés VI",
+        "Electiva Institucional II",
+        "Deporte formativo"
+      ]
+    ]
+  },
+  {
+    "id": "licenciatura-en-ciencias-sociales",
+    "nombre": "Licenciatura en Ciencias Sociales",
+    "semestres": [
+      [
+        "Comunicación lingüística I",
+        "Matemáticas para profesionales",
+        "Inglés I",
+        "Diversidad Cultural",
+        "Introducción a las Ciencias Sociales",
+        "Historia y filosofía de la educación",
+        "Psicología general y evolutiva",
+        "Didáctica de las ciencias sociales",
+        "Electiva I"
+      ],
+      [
+        "Competencias comunicativas en español, escritura y argumentación",
+        "Epistemología",
+        "Inglés II",
+        "El tiempo y la cultura I",
+        "Globalización, cultura y medios de comunicación",
+        "Psicología del aprendizaje",
+        "Didáctica y Evaluación en las Ciencias Sociales"
+      ],
+      [
+        "Metodología y técnicas de investigación",
+        "Inglés III",
+        "El tiempo y las Culturas II",
+        "Pedagogía",
+        "Sociología de la educación",
+        "Práctica pedagógica de observación",
+        "Electiva I de facultad"
+      ],
+      [
+        "Ética",
+        "Uso didáctico de las TIC",
+        "Inglés IV",
+        "Problema agrario y conflicto armado",
+        "El tiempo y las culturas III",
+        "Ambientes de aprendizaje",
+        "Antropología de la educación",
+        "Práctica pedagógica de inmersión",
+        "Electiva I institucional",
+        "Electiva II de programa"
+      ],
+      [
+        "Fundamento s de democracia y construcción de ciudadanía",
+        "Inglés V",
+        "Poder e imperios",
+        "Gestión, evaluación y desarrollo educativo",
+        "Práctica pedagógica de formación en Investigación en el aula",
+        "Didáctica de la práctica educativa",
+        "Electiva II institucional",
+        "Electiva II facultad"
+      ],
+      [
+        "Pensamiento político y cultura de la paz",
+        "Razonamiento cuantitativo",
+        "Inglés VI",
+        "Construcción social de la Familia",
+        "Currículo",
+        "Práctica de formación educativa",
+        "Electiva IV de programa",
+        "Electiva III de facultad"
+      ],
+      [
+        "Análisis crítico del discurso",
+        "El docente investigador",
+        "Problemáticas de las apuestas productivas y la Inversión extranjera",
+        "Experiencias pedagógicas y educativas de la paz en el aula",
+        "Práctica educativa",
+        "Electiva de programa V",
+        "Electiva de programa VI"
+      ],
+      [
+        "Constitución política",
+        "Estudios latinoamericanos",
+        "Práctica de investigación pedagógica en primaria",
+        "Electiva IV de facultad"
+      ],
+      [
+        "Medio ambiente",
+        "Práctica de investigación pedagógica en secundaria"
+      ]
+    ]
+  },
+  {
+    "id": "licenciatura-en-educacion-artistica",
+    "nombre": "Licenciatura en Educación Artística",
+    "semestres": [
+      [
+        "Taller seminario gramática de los lenguajes artísticos",
+        "Historia de la filosofía de la educación",
+        "Sociología de la educación",
+        "Psicología general y evolutiva",
+        "Comunicación lingüística",
+        "Ética",
+        "Electiva institucional"
+      ],
+      [
+        "Taller seminario técnicas de los lenguajes artísticos",
+        "Práctica de observación",
+        "Psicología del aprendizaje",
+        "Pedagogía",
+        "Epistemología"
+      ],
+      [
+        "Danzas colombianas",
+        "Práctica coral",
+        "Seminario de la cultura universal",
+        "Didáctica aplicada a la educación básica primaria",
+        "Currículo",
+        "Metodología y herramientas de investigación",
+        "Competencias comunicativas en español, escritura y argumentación",
+        "Constitución política",
+        "Componente Flexible de programa I"
+      ],
+      [
+        "Procesos tridimensionales básicos",
+        "Práctica instrumental ORFF",
+        "Seminario problemáticas contemporáneas del arte",
+        "Práctica de investigación (nivel básico primaria)",
+        "Gestión, evaluación y desarrollo educativo",
+        "Componente Flexible de programa II"
+      ],
+      [
+        "Poéticas del arte dramático",
+        "Instrumento musical I",
+        "Seminario arte e identidad",
+        "Didáctica aplicada a la educación secundaria y media",
+        "Seminario de investigación",
+        "Inglés I",
+        "- Medio ambiente",
+        "Componente Flexible de programa II"
+      ],
+      [
+        "Procesos tridimensionales contemporáneos",
+        "Instrumento musical II",
+        "Gestión cultural y emprendimiento",
+        "Práctica de investigación (nivel básica secundaria y media",
+        "Inglés II",
+        "Componente Flexible de programa IV"
+      ],
+      [
+        "Puesta en escena y espectáculo",
+        "Instrumento musical III",
+        "Didáctica de la educación artística comunitaria",
+        "Inglés III",
+        "Matemática para profesionales",
+        "Componente flexible A R T I",
+        "Componente Flexible de programa V"
+      ],
+      [
+        "Procesos de imagen fija y en movimiento",
+        "Práctica comunitaria",
+        "Inglés IV",
+        "Electiva institucional",
+        "Componente Flexible de programa VI"
+      ],
+      [
+        "Práctica de profundización",
+        "Componente flexible A R T I",
+        "Componente Flexible de programa VII"
+      ]
+    ]
+  },
+  {
+    "id": "licenciatura-en-educacion-basica-con-enfasis-en-educacion-fisica",
+    "nombre": "Licenciatura en Educación Física, Recreación y Deportes",
+    "semestres": [
+      [
+        "Comunicación Lingüística",
+        "Sociología de la educación",
+        "Morfofisiología",
+        "El juego y la introducción a la Educación Física y formación deportiva",
+        "Primeros auxilios",
+        "Historia y filosofía de la educación",
+        "Psicología general y evolutiva",
+        "Educación rítmica",
+        "Historia del movimiento humano y de la Educación Física"
+      ],
+      [
+        "Ética",
+        "Competencia comunicativa en español, escritura y argumentación",
+        "Psicología del aprendizaje",
+        "Inglés I",
+        "Fisiología del ejercicio",
+        "Aeróbicos",
+        "Deportes individuales I",
+        "Electiva institucional I"
+      ],
+      [
+        "Inglés II",
+        "Pedagogía",
+        "Kinesiología y Biomecánica",
+        "Pedagogía y didáctica de la danza",
+        "Matemática para profesionales",
+        "Deportes individuales II",
+        "Deportes de conjunto I"
+      ],
+      [
+        "Medio Ambiente",
+        "Currículo",
+        "Inglés III",
+        "Actividad física y salud",
+        "Desarrollo motor y teorías de la motricidad",
+        "Fundamentos didácticos de los deportes individuales I",
+        "Deportes de conjunto II",
+        "Psicología de la actividad Física y el deporte"
+      ],
+      [
+        "Epistemología",
+        "Constitución Política",
+        "Gestión, evaluación y desarrollo educativo",
+        "Desarrollo humano, motricidad y creatividad",
+        "Fundamentos didácticos de los deportes individuales II",
+        "Fundamentos didácticos de los deportes de conjunto I",
+        "Dimensiones del ocio y expresiones lúdicas",
+        "Gestión de organismos deportivos"
+      ],
+      [
+        "Didáctica de la Edu.Fisica",
+        "Aprendizaje motor",
+        "Fundamentos en ocio, tiempo libre y recreación para el buen vivir",
+        "Fundamentos de la gestión deportiva y el emprendimiento",
+        "Fundamentos en preparación deportiva",
+        "Fundamentos didácticos de los deportes de conjunto II"
+      ],
+      [
+        "Práctica pedagógica en Edu.Fisica en primaria",
+        "Actividad física, deporte y diversidad",
+        "Énfasis I en ocio, tiempo libre y recreación para el buen vivir",
+        "Énfasis I de la gestión deportiva y el emprendimiento",
+        "Énfasis I en preparación deportiva",
+        "Metodologías y técnicas de la investigación",
+        "Fundamentos teórico-práctico en actividad física con poblaciones especiales",
+        "Inglés IV",
+        "Electiva institucional I"
+      ],
+      [
+        "Inglés V",
+        "Práctica pedagógica de Edu.Fisica en secundaria",
+        "Deportes de aventura y alternativos",
+        "Seminario de la investigación",
+        "Énfasis II en ocio, tiempo libre y recreación para el buen vivir",
+        "Énfasis II en preparación deportiva",
+        "Componente flexible I y II"
+      ],
+      [
+        "Inglés VI",
+        "Práctica en énfasis de la gestión deportiva y el emprendimiento",
+        "Práctica en énfasis preparación deportiva",
+        "Práctica en énfasis en ocio, tiempo libre y recreación para el buen vivir",
+        "Electiva de programa I, II y III"
+      ]
+    ]
+  },
+  {
+    "id": "licenciatura-en-educacion-infantil",
+    "nombre": "Licenciatura en Educación Infantil",
+    "semestres": [
+      [
+        "Entorno cultural",
+        "Didáctica de la música",
+        "Didáctica de las artes plásticas aplicadas",
+        "Matemáticas para profesionales",
+        "Historia y filosofía de la educación"
+      ],
+      [
+        "Neurocognición Y desarrollo Infantil",
+        "Didáctica de La Expresión Corporal Y Lúdica",
+        "Epistemología",
+        "Pedagogía",
+        "Sociología de La Educación",
+        "Comunicación Lingüística I",
+        "Electiva I"
+      ],
+      [
+        "Pedagogía Infantil",
+        "desarrollo Y Cuidado del Infante",
+        "Didáctica del desarrollo del Pensamiento Matemático",
+        "Competencias Comunicativas En español, Escritura Y Argumentación",
+        "Inglés I",
+        "Ética",
+        "Componente Flexible de Programa I",
+        "Componente Flexible de Programa II"
+      ],
+      [
+        "Didáctica Integral",
+        "Estimulación",
+        "Didáctica de Los Procesos de Lectura Y Escritura",
+        "Inglés II",
+        "Psicología General Y Evolutiva",
+        "Componente Flexible de Programa III"
+      ],
+      [
+        "Observación Y Acompañamiento",
+        "Pluriculturalidad, Diversidad E Inclusión",
+        "Didáctica de La Expresión Literaria Y Lúdica",
+        "Inglés III",
+        "Psicología del Aprendizaje",
+        "Currículo"
+      ],
+      [
+        "Técnicas de Investigación",
+        "Didáctica del descubrimiento del Medio En Las Ciencias Naturales",
+        "Didáctica del descubrimiento del Medio En Las Ciencias Sociales",
+        "Práctica Profesional I Primera Infancia",
+        "Inglés IV",
+        "Medio Ambiente",
+        "Componente Flexible de Programa IV"
+      ],
+      [
+        "Seminario de Investigación",
+        "Didáctica de Inglés I",
+        "desarrollo Comunitario Y Familiar Y Práctica Social",
+        "Gestión, Evaluación Y desarrollo Educativo",
+        "Constitución Política",
+        "Componente Flexible de Facultad I",
+        "Componente Flexible de Programa V"
+      ],
+      [
+        "Valores democráticos de La Niñez",
+        "Didáctica de Inglés II",
+        "Organización, Administración Y Legislación Centros Infantiles",
+        "Práctica Profesional II Pedagógica",
+        "Electiva II",
+        "Componente Flexible de Facultad II",
+        "Componente Flexible de Programa VI"
+      ]
+    ]
+  },
+  {
+    "id": "licenciatura-en-lenguas-extranjeras",
+    "nombre": "Licenciatura en Lenguas Extranjeras con Énfasis en Inglés",
+    "semestres": [
+      [
+        "Basic English I",
+        "Literacy Skills",
+        "Historia y Filosofía de la Educación",
+        "Sociología de la Educación",
+        "Psicología General y Evolutiva"
+      ],
+      [
+        "Basic English II",
+        "Phonetics and Phonology I",
+        "Lingüística General",
+        "Pedagogía",
+        "Competencias Comunicativas en Español, Escritura y Argumentación"
+      ],
+      [
+        "Pre-intermediate English",
+        "Psicosociolingüística",
+        "Introduction to Teaching Settings",
+        "Currículo",
+        "Psicología del Aprendizaje",
+        "Constitución Política",
+        "Electiva de Facultad"
+      ],
+      [
+        "Intermediate English",
+        "Technology Enhanced Language Learning & Teaching",
+        "Language Learning Theories and Teaching Methods",
+        "Gestión y Desarrollo Educativo",
+        "Epistemología"
+      ],
+      [
+        "Upper-Intermediate English",
+        "Foundations of Research in Education and Applied Linguistics",
+        "Course Design and Assessment",
+        "Medio Ambiente",
+        "Matemáticas para Profesionales",
+        "Electiva Institucional"
+      ],
+      [
+        "Advance English",
+        "Research Seminar in Education and Applied Linguistics",
+        "Language Skills Teaching",
+        "Teaching English to Children",
+        "Electiva de Facultad"
+      ],
+      [
+        "Academic Writing I",
+        "Teaching Practice I",
+        "Reflective Teaching",
+        "Electiva de Programa",
+        "Electiva Institucional"
+      ],
+      [
+        "Globalization and Language Teaching",
+        "Teaching Practice II",
+        "Electiva de Programa",
+        "Electiva de Programa"
+      ],
+      [
+        "Literature in English",
+        "Teaching Practice III",
+        "Ética",
+        "Electiva de Programa"
+      ]
+    ]
+  },
+  {
+    "id": "licenciatura-en-literatura-y-lengua-castellana",
+    "nombre": "Licenciatura en Literatura y Lengua Castellana",
+    "semestres": [
+      [
+        "Ética",
+        "Historia y filosofía de la educación",
+        "Psicología general y evolutiva",
+        "Inglés I",
+        "Introducción a la lingüística",
+        "Lectura y argumentación",
+        "Introducción a la literatura"
+      ],
+      [
+        "Medio ambiente",
+        "Psicología del aprendizaje",
+        "Inglés II",
+        "Niveles discursivos de la lengua",
+        "Composición escrita de discursos argumentativos",
+        "Teoría del discurso literario I",
+        "Electiva institucional I"
+      ],
+      [
+        "Currículo",
+        "Inglés III",
+        "Didáctica de la lectura y escritura",
+        "Análisis gramatical",
+        "Oralidad y escritura creativa",
+        "Teoría del discurso literario"
+      ],
+      [
+        "Inglés IV",
+        "Didáctica del discurso multimodal",
+        "Lenguaje, sociedad y cultura",
+        "Literatura europea y norteamericana",
+        "Electiva de programa I",
+        "Electiva institucional II",
+        "Electiva de facultad I"
+      ],
+      [
+        "Epistemología",
+        "Inglés V",
+        "Didáctica de la lengua y la literatura",
+        "Lenguaje, cognición y educación",
+        "Historia de la lengua castellana",
+        "Literatura española"
+      ],
+      [
+        "Constitución política",
+        "Matemáticas para profesionales",
+        "Inglés VI",
+        "Práctica pedagógica I formación y observación",
+        "Lenguaje y discurso",
+        "Literatura infantil y juvenil",
+        "Electiva de programa II"
+      ],
+      [
+        "Pedagogía",
+        "Práctica pedagógica II propuesta e intervención",
+        "Seminario de investigación pedagógica",
+        "Literatura Latinoamericana",
+        "Electiva de facultad II",
+        "Electiva de programa III"
+      ],
+      [
+        "Gestión, evaluación y desarrollo educativo",
+        "Práctica pedagógica III intervención",
+        "Literatura colombiana",
+        "Electiva de programa IV"
+      ],
+      [
+        "Sociología de la investigación",
+        "Práctica pedagógica – sistematización IV",
+        "Electiva de programa V",
+        "Electiva de programa VI"
+      ]
+    ]
+  },
+  {
+    "id": "licenciatura-en-matematicas",
+    "nombre": "Licenciatura en Matemáticas",
+    "semestres": [
+      [
+        "Precalculo",
+        "Geometría",
+        "Inglés I",
+        "Historia y filosofía de la educación",
+        "Comunicación lingüística",
+        "Ética",
+        "Medio ambiente",
+        "Constitución política"
+      ],
+      [
+        "Cálculo diferencial",
+        "Algebra lineal",
+        "Estadística descriptiva",
+        "Enseñanza de la aritmética y la geometría",
+        "Inglés II",
+        "Psicología general y evolutiva"
+      ],
+      [
+        "Cálculo integral",
+        "Probabilidad y estadística",
+        "Enseñanza y aprendizaje del álgebra y la estadística",
+        "Práctica pedagógica I",
+        "Inglés II",
+        "Psicología del aprendizaje"
+      ],
+      [
+        "Estructuras Algebraicas",
+        "Enseñanza y Aprendizaje del Cálculo",
+        "Práctica Pedagógica II",
+        "Inglés IV",
+        "Epistemología"
+      ],
+      [
+        "Lógica y teoría de conjuntos",
+        "Investigación en educación matemática",
+        "Práctica pedagógica III",
+        "Pedagogías"
+      ],
+      [
+        "Ecuaciones diferenciales",
+        "Física I",
+        "Didáctica de la matemática",
+        "Práctica pedagógica IV",
+        "Inglés V",
+        "Currículo",
+        "Sociología de la educación",
+        "Teoría de grupos y anillos"
+      ],
+      [
+        "Análisis I",
+        "Teoría de anillos y módulos",
+        "Epistemología e historia de la matemática",
+        "Seminario de investigación",
+        "Práctica profesional docente I",
+        "Inglés VI",
+        "Gestión, evaluación y desarrollo educativo",
+        "Competencias comunicativas en español, escritura y argumentación"
+      ],
+      [
+        "Ecuaciones diferenciales parciales",
+        "Teoría de grafos",
+        "Física II",
+        "Currículo colombiano en matemáticas escolares",
+        "Práctica profesional docente II",
+        "Flexible de facultad I",
+        "Flexible Institucional I"
+      ],
+      [
+        "Análisis II",
+        "Teoría de la medida",
+        "Estadística inferencial",
+        "Diseño de recursos y materiales para el aprendizaje y la evaluación en Matemática",
+        "Práctica profesional docente III",
+        "Flexible de facultad II",
+        "Flexible Institucional II",
+        "Resolución de problemas matemáticos",
+        "Razones, proporciones y trigonometría",
+        "El arte y el desarrollo del pensamiento visual"
+      ]
+    ]
+  },
+  {
+    "id": "matematica-aplicada",
+    "nombre": "Matemáticas Aplicada",
+    "semestres": [
+      [
+        "Fundamentos de matemáticas",
+        "Geometría euclidiana",
+        "Métodos de resolución de problemas del álgebra, geometría y combinatoria",
+        "Comunicación lingüística",
+        "Química general",
+        "Epistemología"
+      ],
+      [
+        "Cálculo diferencial",
+        "Álgebra lineal I",
+        "Estadística descriptiva",
+        "Programación y métodos numéricos",
+        "Medio ambiente",
+        "Biología general"
+      ],
+      [
+        "Cálculo integral",
+        "Álgebra lineal II",
+        "Lógica y teoría de conjuntos",
+        "Probabilidad",
+        "Física básica",
+        "Historia y epistemología de la matemática"
+      ],
+      [
+        "Cálculo vectorial",
+        "Ecuaciones diferenciales ordinarias",
+        "Sucesiones y series",
+        "Teoría de números",
+        "Didáctica de las matemáticas",
+        "Electiva institucional I",
+        "Constitución política"
+      ],
+      [
+        "Análisis real",
+        "Análisis numérico",
+        "Estructuras algebraicas",
+        "Estadística aplicada",
+        "Optimización",
+        "C.C.F. Componente Complementario Flexible -1"
+      ],
+      [
+        "Análisis en varias variables",
+        "Matemática computacional",
+        "Modelización matemática",
+        "Ciencia de datos",
+        "Seminario de investigación",
+        "C.C.F. Componente Complementario Flexible -2"
+      ],
+      [
+        "Topología",
+        "Optimización dinámica",
+        "Biomatemáticas",
+        "Introducción a los sistemas dinámicos",
+        "Ética",
+        "C.C.F. Componente Complementario Flexible -3"
+      ],
+      [
+        "Análisis complejo",
+        "Análisis funcional y EDP’s",
+        "Economía matemática",
+        "Sistemas dinámicos avanzados",
+        "Electiva institucional II",
+        "C.C.F. Componente Complementario Flexible -4"
+      ],
+      [
+        "Práctica profesional"
+      ]
+    ]
+  },
+  {
+    "id": "medicina",
+    "nombre": "Medicina",
+    "semestres": [
+      [
+        "Biología",
+        "Biofísica",
+        "Química Orgánica Especial",
+        "Comportamiento Humano",
+        "Desarrollo Social y Contexto",
+        "Componente flexible",
+        "Medio ambiente"
+      ],
+      [
+        "Morfología",
+        "Histología",
+        "Embriología",
+        "Atención Prehospitalaria",
+        "Componente flexible",
+        "Ética"
+      ],
+      [
+        "Neurociencias",
+        "Fisiología",
+        "Bioquímica",
+        "Componente flexible",
+        "Comunicación lingüística"
+      ],
+      [
+        "Microbiología y Parasitología",
+        "Patología",
+        "Inmunología",
+        "Genética",
+        "Bioestadística",
+        "Componente flexible",
+        "Constitución política"
+      ],
+      [
+        "Semiología",
+        "Farmacología",
+        "Epistemología General",
+        "Epidemiología",
+        "Componente flexible"
+      ],
+      [
+        "Medicina interna",
+        "Bioética",
+        "Componente flexible"
+      ],
+      [
+        "Pediatría",
+        "Vigilancia y salud pública",
+        "Sociedad y salud I",
+        "Metodología de la investigación",
+        "Componente flexible"
+      ],
+      [
+        "Cirugía General",
+        "Psiquiatría",
+        "Sociedad y salud II",
+        "Técnicas I",
+        "Componente flexible"
+      ],
+      [
+        "Cirugía Especialidades",
+        "Rehabilitación",
+        "Medicina familiar",
+        "Administración I",
+        "Técnicas II",
+        "Componente flexible"
+      ],
+      [
+        "Ginecología obstetricia",
+        "Medicina legal",
+        "Administración II",
+        "Componente flexible"
+      ]
+    ]
+  },
+  {
+    "id": "psicologia",
+    "nombre": "Psicología",
+    "semestres": [
+      [
+        "Filosofía e historia de la psicología",
+        "Introducción a la Psicología",
+        "Psicobiología",
+        "Sujeto y Sociedad",
+        "Estadística Descriptiva",
+        "Electiva de Facultad I",
+        "Comunicación Lingüística"
+      ],
+      [
+        "Conductismo",
+        "Sujeto y Cultura",
+        "Teorías de la Personalidad y del Desarrollo Humano",
+        "Sensación y Percepción",
+        "Estadística Inferencial",
+        "Medio Ambiente",
+        "Electiva Institucional I"
+      ],
+      [
+        "Neurociencias",
+        "Psicología Social",
+        "Psicopatología",
+        "Atención y Memoria",
+        "Motivación y Emoción",
+        "Estadística de las Ciencias Sociales",
+        "Constitución Política"
+      ],
+      [
+        "Psicoanálisis",
+        "Psicofarmacología",
+        "Neuropsicología",
+        "Pensamiento y Lenguaje",
+        "Psicometría",
+        "Electiva Específica I"
+      ],
+      [
+        "Clínica Cognitiva - Conductual",
+        "Derechos Humanos y Construcción de Paz",
+        "Entrevista",
+        "Niñez",
+        "Pruebas Psicológicas",
+        "Psicología Comunitaria",
+        "Epistemología de las Ciencias Sociales"
+      ],
+      [
+        "Humanismo y Fenomenología",
+        "Juventud",
+        "Psicología Educativa",
+        "Metodología de la Investigación en las Ciencias Sociales",
+        "Ética",
+        "Electiva Específica II",
+        "Electiva Institucional II"
+      ],
+      [
+        "Adultez",
+        "Clínica Neuropsicológica",
+        "Diseño Metodológico",
+        "Psicología de la Salud",
+        "Electiva Específica lll"
+      ],
+      [
+        "Psicología y Arte",
+        "Clínica Psicoanalítica",
+        "Vejez",
+        "Técnicas e Instrumentos de la Investigación",
+        "Psicología Laboral",
+        "Electiva Específica IV",
+        "Electiva de Facultad II"
+      ],
+      [
+        "Clínica Humanista",
+        "Análisis de la Información",
+        "Psicología Jurídica",
+        "Ética en Psicología",
+        "Electiva Específica V"
+      ],
+      [
+        "Seminario de Práctica Profesional",
+        "Práctica Profesional"
+      ]
+    ]
+  },
+  {
+    "id": "tecnica-profesional-cafe",
+    "nombre": "Técnica Profesional en Comercialización del Café",
+    "semestres": [
+      [
+        "Fundamentos de Matemáticas",
+        "Biología General",
+        "Introducción a la Ingeniería del Café",
+        "Comercialización del Café",
+        "Cultura y Consumo del Café",
+        "Álgebra Lineal Aplicada"
+      ],
+      [
+        "Física Mecánica",
+        "Química General",
+        "Mercados Nacionales e Internacionales del Café",
+        "Costos y Precios del Café",
+        "Logística y Distribución del Café",
+        "Cálculo Diferencial"
+      ],
+      [
+        "Fundamentos de Investigación I",
+        "Medio Ambiente",
+        "Probabilidad y Estadística",
+        "Comunicación Lingüística",
+        "Técnicas de Negociación Comercial",
+        "Calidad Sensorial del Café",
+        "Marketing Digital para el Café",
+        "Gestión Sostenible"
+      ],
+      [
+        "Fundamentos Empresarial I",
+        "Constitución Política y Formación en Cultura de Paz",
+        "Modalidad de Grado Nivel Técnico",
+        "Ventas y Servicio al Cliente",
+        "Innovación en Productos Derivados del Café",
+        "Electiva de Profundización I",
+        "Fundamentos de Administración y Economía"
+      ]
+    ]
+  },
+  {
+    "id": "tecnica-produccion-cafetera",
+    "nombre": "Técnica Profesional en Producción Cafetera",
+    "semestres": [
+      [
+        "Fundamentos de Matemáticas",
+        "Biología General",
+        "Introducción a la Ingeniería del Café",
+        "Agronomía",
+        "Ciencias Ambientales",
+        "Álgebra Lineal Aplicada"
+      ],
+      [
+        "Física Mecánica",
+        "Química General",
+        "Fisiología Vegetal y de Cultivos",
+        "Manejo Integrado de Plagas, Enfermedades y Arvenses",
+        "Sistemas de Riego y Drenaje",
+        "Cálculo Diferencial"
+      ],
+      [
+        "Fundamentos de Investigación I",
+        "Medio Ambiente",
+        "Probabilidad y Estadística",
+        "Comunicación Lingüística",
+        "Cosecha y Beneficio del Café",
+        "Mecánica Agrícola en el Sector Cafetero",
+        "Agrícolas",
+        "Electiva de Profundización Propedéutica"
+      ],
+      [
+        "Fundamentos Empresarial I",
+        "Constitución Política y Formación en Cultura de Paz",
+        "Modalidad de Grado Nivel Técnico",
+        "Calidad del Café Verde",
+        "Innovación Productiva del Café",
+        "Electiva de Profundización I",
+        "Fundamentos de Administración y Economía"
+      ]
+    ]
+  },
+  {
+    "id": "tecnologia-en-desarrollo-de-software",
+    "nombre": "Tecnología en Desarrollo de Software",
+    "semestres": [
+      [
+        "Fundamentos de matemáticas",
+        "Introducción a la tecnología",
+        "Introducción a la programación",
+        "Lectura de texto en inglés",
+        "Comunicación lingüística I",
+        "Arquitectura de computadores"
+      ],
+      [
+        "Cálculo diferencial",
+        "Programación orientada a objetos",
+        "Medio ambiente",
+        "Socio-humanística I",
+        "Sistemas operativos",
+        "Fundamentos de administración",
+        "Constitución política",
+        "Inglés"
+      ],
+      [
+        "Cálculo integral",
+        "Álgebra lineal",
+        "Programación avanzada",
+        "Ingeniería de software",
+        "Base de datos I",
+        "Deporte formativo",
+        "Fundamentos empresarial",
+        "Inglés II"
+      ],
+      [
+        "Probabilidad y estadística",
+        "Electiva I",
+        "Programación web",
+        "Análisis y diseño orientado a objetos",
+        "Práctica profesional I",
+        "Redes 1",
+        "Inglés III"
+      ],
+      [
+        "Fundamentos de investigación",
+        "Electiva II",
+        "Electiva IlI",
+        "Programación de dispositivos móviles",
+        "Práctica profesional II",
+        "Socio-humanística II",
+        "Ética",
+        "Inglés IV"
+      ]
+    ]
+  },
+  {
+    "id": "tecnologia-en-obras-civiles",
+    "nombre": "Tecnología en Obras Civiles",
+    "semestres": [
+      [
+        "Cálculo Diferencial",
+        "Física Mecánica",
+        "Dibujo Ingeniería",
+        "Química General",
+        "Introducción A Las Construcciones Civiles",
+        "Medio Ambiente",
+        "Ética"
+      ],
+      [
+        "Cálculo Integral",
+        "Álgebra Lineal",
+        "Física Electromagnética",
+        "Estática",
+        "Geología Para Ingenieros",
+        "Constitución Política",
+        "Inglés I",
+        "Deporte formativo"
+      ],
+      [
+        "Probabilidad Y Estadística",
+        "Redes Eléctricas Media Y Baja Tensión",
+        "Resistencia De Materiales",
+        "Biología General",
+        "Interpretación De Planos autocad",
+        "Fundamentos De Administración",
+        "Electiva Socio Humanística (I)",
+        "Inglés II"
+      ],
+      [
+        "Mecánica De Fluidos",
+        "Topografía",
+        "Construcción De Edificaciones",
+        "Materiales De La Construcción",
+        "Mecánica De Suelos",
+        "Administración De Empresas Constructoras",
+        "Electiva Tecnología Aplicada (I)",
+        "Inglés III"
+      ],
+      [
+        "Construcción Redes Hidráulicas y Sanitarias",
+        "Equipos Y Construcción De Vías y Pavimentos",
+        "Fundamentos De Economía",
+        "Administración, Presupuesto Y Programación De Obras",
+        "Supervisión Técnica E Interventoría",
+        "Comunicación Institucional Lingüística",
+        "Electiva Tecnología Aplicada (II)",
+        "Inglés IV"
+      ]
+    ]
+  }
+]

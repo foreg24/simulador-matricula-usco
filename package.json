@@ -1,0 +1,12 @@
+{
+  "name": "matricula-simulator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve -l 3000 .",
+    "test": "node --test",
+    "scrape": "node tools/scrape-pensum.mjs",
+    "pensum": "node tools/scrape-pensum.mjs && node tools/build-pensum.mjs"
+  }
+}
