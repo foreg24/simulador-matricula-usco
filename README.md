@@ -87,4 +87,4 @@ Para la versión de solo datos de prueba (sin iniciar sesión), usa
 
 ## Publicar en Vercel
 
-Importa el repositorio y deja el preset en **Other**. No hay paso de compilación.
+Importa el repositorio en Vercel y deja el preset en **Other**. El build (`npm run build`) prepara en `dist/` solo los archivos estáticos del simulador; Vercel publica esa carpeta. El servidor local de inicio de sesión no se despliega: la versión pública usa datos de prueba y no debe pedir credenciales.

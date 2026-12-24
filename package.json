@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node tools/build-pensum.mjs && node tools/servidor-local.mjs",
+    "build": "node tools/build-site.mjs",
     "dev": "node tools/servidor-local.mjs",
     "preview": "npx serve -l 3000 .",
     "test": "node --test",
