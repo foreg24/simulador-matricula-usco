@@ -45,7 +45,9 @@ export function fusionar(base, scraped, oficial) {
   const nuevos = scraped
     .filter((s) => !idsBase.has(s.id) && s.semestres?.length)
     .map((s) => (NOMBRES[s.id] ? { ...s, nombre: NOMBRES[s.id] } : s));
-  return [...fusionado, ...nuevos].sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+  return [...fusionado, ...nuevos]
+    .map((p) => (NOMBRES[p.id] ? { ...p, nombre: NOMBRES[p.id] } : p))
+    .sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
 }
 
 async function principal() {
